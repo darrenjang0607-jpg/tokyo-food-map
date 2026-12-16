@@ -128,7 +128,26 @@ input.search::placeholder{color:var(--ink2)}
 .chips.tg .chip[aria-pressed="true"].l{background:var(--moss);border-color:var(--moss);color:#fff}
 .chips.tg .chip[aria-pressed="true"].t{background:var(--gold);border-color:var(--gold);color:#fff}
 .chips.tg .chip[aria-pressed="true"].rr{background:var(--torii);border-color:var(--torii);color:#fff}
+.chips.tg .chip[aria-pressed="true"].bn{background:var(--ai);border-color:var(--ai);color:#fff}
+.chips.tg .chip[aria-pressed="true"].wk{background:var(--moss);border-color:var(--moss);color:#fff}
 .tag.req{background:rgba(184,64,42,.12);border-color:transparent;color:var(--torii);font-weight:700}
+
+/* ── 브레이크타임·예약 배지 (2026-12-16) ── */
+.facts{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.fact{font-size:10.7px;line-height:1.55;border-radius:999px;padding:1px 7px;white-space:nowrap;border:1px solid transparent;letter-spacing:-.01em}
+.fact.br{background:rgba(39,69,92,.10);color:var(--ai)}
+.fact.rq{background:rgba(184,64,42,.13);color:var(--torii);font-weight:700}
+.fact.rc{background:rgba(169,124,43,.14);color:var(--gold);font-weight:600}
+.fact.wk{background:rgba(91,109,71,.13);color:var(--moss);font-weight:600}
+@media (prefers-color-scheme: dark){
+  .fact.br{background:rgba(143,180,207,.17);color:var(--ai)}
+  .fact.rq{background:rgba(226,105,76,.19);color:var(--torii)}
+  .fact.rc{background:rgba(214,165,82,.19);color:var(--gold)}
+  .fact.wk{background:rgba(159,184,132,.17);color:var(--moss)}
+}
+.more{width:100%;padding:9px;border:1px dashed var(--line);border-radius:8px;background:transparent;
+  color:var(--ink2);font-family:inherit;font-size:12px;cursor:pointer}
+#morebox{margin-top:9px}
 .scores{display:flex;flex-wrap:wrap;gap:9px;margin-top:7px;font-family:"JetBrains Mono",monospace;font-size:12px}
 .scores .tb{color:var(--torii)} .scores .gg{color:var(--ai)} .scores .hh{color:var(--ink2);font-family:Pretendard,sans-serif;font-size:11.5px}
 .note{margin:7px 0 0;font-size:12.5px;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
@@ -348,7 +367,7 @@ h2 small{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--ink2)
   <div class="warn"><b>쓰는 법</b> — 마음에 안 들면 <b>다른 조합</b>을 누르면 같은 조건에서 다음 후보로 바뀝니다. <b>1차 대안</b>을 누르면 그 가게로 교체되고, <b>카톡·메모로 복사</b>를 누르면 코스 전체가 글로 나옵니다. 예약이 걸린 곳(📞)은 그날의 기준점으로 고정하세요.</div>
 </section>
 
-<p class="src">출처: 타베로그(award.tabelog.com 공식 百名店 발표 2024~2026 전수 스크랩 · 장르별 도쿄 랭킹 실측) · 구글맵 실측 2026-12-14~16 · 인스타 릴스 판독 2026-12-15~16 · 2026-12-16 &lt;2026 도쿄 디저트 모음집&gt;(@today_dessert) 11곳 + @sushi.bus 스시버스 검증(구글맵·타베로그 실측) · 2026-12-16 런③ S·A티어 직접 발굴 20곳(구글 4.2+ ∩ 타베로그 3.55+/百名店 실측, 수록 448곳 · 2026-12-16 런④ 百名店 2차 발굴 47곳 추가 실측(수록 495곳) · 2026-12-16 런⑤ 百名店 3차 발굴 35곳 추가 실측(수록 530곳) · 2026-12-16 百名店 4차 발굴 6곳 추가 실측(수록 536곳) · 2026-12-16 저녁 신규 3곳(긴자 아게산 Age.3·나카메구로 스타벅스 리저브 로스터리 도쿄·고탄다 토리구치) 추가 실측(수록 539곳). 등급 기준 = <b>백명점 또는 타베 3.7+ = S</b>, 구글 4.2+ ∩ 타베 3.5+ = A, 구글 4.2+ ∩ 타베 3.4+ = B, 나머지 로컬·신규 = C. 평점·영업시간은 조회 시점(2026-12) 값이니 방문 전에 타베로그·구글맵에서 한 번 더 확인하세요.</p>
+<p class="src">출처: 타베로그(award.tabelog.com 공식 百名店 발표 2024~2026 전수 스크랩 · 장르별 도쿄 랭킹 실측) · 구글맵 실측 2026-12-14~16 · 인스타 릴스 판독 2026-12-15~16 · 2026-12-16 &lt;2026 도쿄 디저트 모음집&gt;(@today_dessert) 11곳 + @sushi.bus 스시버스 검증(구글맵·타베로그 실측) · 2026-12-16 런③ S·A티어 직접 발굴 20곳(구글 4.2+ ∩ 타베로그 3.55+/百名店 실측, 수록 448곳 · 2026-12-16 런④ 百名店 2차 발굴 47곳 추가 실측(수록 495곳) · 2026-12-16 런⑤ 百名店 3차 발굴 35곳 추가 실측(수록 530곳) · 2026-12-16 百名店 4차 발굴 6곳 추가 실측(수록 536곳) · 2026-12-16 저녁 신규 3곳(긴자 아게산 Age.3·나카메구로 스타벅스 리저브 로스터리 도쿄·고탄다 토리구치) 추가 실측(수록 539곳). 등급 기준 = <b>백명점 또는 타베 3.7+ = S</b>, 구글 4.2+ ∩ 타베 3.5+ = A, 구글 4.2+ ∩ 타베 3.4+ = B, 나머지 로컬·신규 = C. <b>⏸ 브레이크</b> = 영업시간의 런치·디너 사이 30분 이상 공백(중휴), <b>📅 예약필수·예약권장·🚶 예약없이</b> = 영업시간·메모 문구(완전예약제·예약불가·도착순·정리권 등)에서 파싱. 평점·영업시간은 조회 시점(2026-12) 값이니 방문 전에 타베로그·구글맵에서 한 번 더 확인하세요.</p>
 </div>
 
 <script>
@@ -364,7 +383,7 @@ const GROUPS = {
   '음악':'out'
 };
 const CATF = ['전체','라멘','돈카츠','스시','야키토리','텐푸라','카레','이자카야','사우나·온천','카페','음악·레코드','산책·명소','액티비티','숙소','생활권','기타'];
-const TAGF = [['', '🏷 전체'],['L','🔥 로컬·백명점'],['T','⚠️ 관광객 핫플'],['R','📞 예약필수']];
+const TAGF = [['', '🏷 전체'],['L','🔥 로컬·백명점'],['T','⚠️ 관광객 핫플'],['R','📅 예약필수'],['B','⏸ 브레이크'],['W','🚶 예약없이']];
 function catMatch(cat,f){
   if(f==='전체')return true;
   if(f==='사우나·온천')return cat==='사우나'||cat==='온천';
@@ -460,11 +479,48 @@ function closedInfo(h){
   return out;
 }
 function closedOn(h,day){ return closedInfo(h).days.indexOf(day)>=0; }
-function closedToday(it){ return closedOn(it.h,new Date().getDay()); }
+function closedToday(it){ return (it&&it.ct!=null)?it.ct:closedOn(it.h,new Date().getDay()); }
 function dirURL(it){
   if(it && it.lat!=null && it.lng!=null)
     return 'https://www.google.com/maps/dir/?api=1&destination='+(+it.lat).toFixed(6)+','+(+it.lng).toFixed(6);
   return 'https://www.google.com/maps/dir/?api=1&destination='+mapQ(it||{n:'',jp:'',area:''});
+}
+/* ── 브레이크타임(중휴)·예약 여부 파서 — 로드 때 1회만 계산해 캐시 ── */
+function hm2s(s){ const m=/^(\d{1,2}):(\d{2})$/.exec(s); return m?(+m[1])*60+(+m[2]):null; }
+function breakOf(h){
+  if(!h||h==='—') return '';
+  const m=/(\d{1,2}:\d{2})\s*[~〜]\s*(\d{1,2}:\d{2})/.exec(h);
+  if(!m) return '';
+  const a2=hm2s(m[2]); if(a2==null) return '';
+  const m3=/\s*\/\s*(\d{1,2}:\d{2})\s*[~〜]\s*(\d{1,2}:\d{2})/.exec(h.slice(m.index+m[0].length));
+  if(!m3) return '';
+  const b1=hm2s(m3[1]); if(b1==null) return '';
+  const gap=b1-a2;
+  if(gap<30||gap>300) return '';   // 30분 미만은 준비시간, 5시간 초과는 다른 영업일 표기
+  return m[2]+'~'+m3[1];
+}
+const RS_REQ=/(완전\s*예약제|예약\s*제|예약\s*필수|전화\s*예약\s*만|전화예약만|예약\s*전용|시간\s*지정\s*예약|사전\s*예약|예약\s*난이도\s*최상|예약\s*2년)/;
+const RS_WALK=/(예약\s*불가|예약\s*없이|도착순|정리권|번호표|줄\s*순서|줄서기|드롭\s*인|드롭인)/;
+const RS_REC=/(예약\s*가능|예약\s*권장|예약\s*링크|예약\s*기본|TableCheck|테이블체크)/;
+function reserveOf(it){
+  const t=(it.h||'')+' '+(it.note||'');
+  if(it.tg==='R'||RS_REQ.test(t)) return 2;   // 2 = 예약 필수
+  if(RS_WALK.test(t)) return 0;               // 0 = 예약 없이(불가·도착순)
+  if(RS_REC.test(t)) return 1;                // 1 = 예약 권장
+  return null;                                // 모름
+}
+items.forEach(it=>{
+  it.br = breakOf(it.h);
+  it.rs = reserveOf(it);
+  it.ci = closedInfo(it.h);                   // 휴무 파싱도 1회만
+  it.ct = it.ci.days.indexOf(new Date().getDay())>=0;
+});
+function tagHit(it,v){
+  if(!v) return true;
+  if(v==='R') return it.rs===2;
+  if(v==='B') return !!it.br;
+  if(v==='W') return it.rs===0;
+  return it.tg===v;
 }
 
 
@@ -480,7 +536,7 @@ function chips(){
     + `<button class="chip nc" data-nc="1" aria-pressed="${fNoClosed}" title="정기휴무일이 오늘인 곳을 숨깁니다">🚫 오늘(${WD[new Date().getDay()]}) 휴무 빼기</button>`;
   cw.innerHTML = CATF.map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c===fCat}">${esc(c)}</button>`).join('');
   const tw = document.getElementById('tags');
-  tw.innerHTML = TAGF.map(([v,l])=>`<button class="chip ${v==='L'?'l':v==='T'?'t':v==='R'?'rr':''}" data-t="${v}" aria-pressed="${v===fTag}">${l} ${v?items.filter(x=>x.tg===v).length:items.length}</button>`).join('');
+  tw.innerHTML = TAGF.map(([v,l])=>`<button class="chip ${v==='L'?'l':v==='T'?'t':v==='R'?'rr':''}" data-t="${v}" aria-pressed="${v===fTag}">${l} ${v?items.filter(x=>tagHit(x,v)).length:items.length}</button>`).join('');
   tw.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{fTag=b.dataset.t;chips();render();});
   rw.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{fReg=b.dataset.r;chips();render();});
   rw.querySelector('[data-fav]').onclick=()=>{favOnly=!favOnly;chips();render();};
@@ -488,10 +544,67 @@ function chips(){
   cw.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{fCat=b.dataset.c;chips();render();});
 }
 
+const HASMAP = !!document.getElementById('map');
+function cardHTML(it){
+  const g = GROUPS[it.cat]||'food';
+  const tb = it.tb?`<span class="tb">타베 ${it.tb}</span>`:'';
+  const gg = it.gg?`<span class="gg">구글 ${esc(it.gg)}</span>`:'';
+  const hh = it.h&&it.h!=='—'?`<span class="hh">${esc(it.h)}</span>`:'';
+  const ci = it.ci||{txt:''}, ct = !!it.ct;
+  const ctag = ci.txt?`<span class="hh closed" title="정기 휴무일">🚫 ${esc(ci.txt)}</span>`:'';
+  let facts='';
+  if(it.br) facts+=`<span class="fact br" title="중간 휴게시간 — 이 사이엔 주방이 닫힌다">⏸ 브레이크 ${esc(it.br)}</span>`;
+  if(it.rs===2) facts+=`<span class="fact rq" title="예약 없이는 자리 잡기 어려움 — 전화·타베로그·TableCheck">📅 예약필수</span>`;
+  else if(it.rs===1) facts+=`<span class="fact rc" title="예약하면 대기 없이 들어간다">📅 예약권장</span>`;
+  else if(it.rs===0) facts+=`<span class="fact wk" title="예약 불가·도착순 — 줄서서 들어간다">🚶 예약없이</span>`;
+  return `<article class="card ${g}" data-i="${it.i}">
+      <div class="r1"><h3>${esc(it.n)}<span class="jp">${esc(it.jp)}</span></h3>
+        <div class="marks">
+          <button class="mk" data-f="${it.i}" aria-pressed="${fav[it.i]}" aria-label="찜">★</button>
+          <button class="mk v" data-v="${it.i}" aria-pressed="${vis[it.i]}" aria-label="가봄">✓</button>
+        </div></div>
+      <div class="meta"><span class="tag">${esc(it.reg)} · ${esc(it.area)}</span><span class="tag cat">${esc(it.cat)}</span>
+        ${it.cash==='1'?'<span class="tag cash">현금만</span>':''}${it.cash==='2'?'<span class="tag cash">현금 불가</span>':''}${it.tg==='L'?'<span class="tag loc">🔥 로컬·백명점</span>':''}${it.tg==='T'?'<span class="tag hot">⚠️ 관광객 핫플·웨이팅</span>':''}${it.t?`<span class="tag tier ${it.t}" title="${TIERNAME[it.t]}">${TIERLAB[it.t]}</span>`:''}${it.hk?'<span class="tag hk">🔥 백명점</span>':''}${ct?'<span class="tag closednow">오늘 휴무</span>':''}</div>
+      <div class="scores">${tb}${gg}${hh}${ctag}</div>${facts?`
+      <div class="facts">${facts}</div>`:''}
+      <p class="note">${esc(it.note)}</p>
+      <div class="acts">
+        <a class="map" href="https://www.google.com/maps/search/?api=1&query=${mapQ(it)}">구글맵</a>
+        <a class="dir" href="${dirURL(it)}" target="_blank" rel="noopener">🧭 길찾기</a>
+        <a href="https://tabelog.com/rstLst/?sw=${encodeURIComponent(it.jp||it.n)}">타베로그</a>
+        ${(HASMAP&&it.lat!=null&&it.lng!=null)?`<button data-pin="${it.i}">지도에 핀</button>`:''}
+      </div></article>`;
+}
+
+/* ── 묶음 렌더 — 처음 40장만 그리고, 스크롤이 닿으면 40장씩 붙인다 ── */
+const CHUNK = 40;
+let curRows = [], drawn = 0;
+function appendChunk(){
+  const list = document.getElementById('list');
+  if(!list) return;
+  const chunk = curRows.slice(drawn, drawn+CHUNK);
+  if(!chunk.length) return;
+  drawn += chunk.length;
+  const mo = document.getElementById('morebox'); if(mo) mo.remove();
+  list.insertAdjacentHTML('beforeend', chunk.map(cardHTML).join(''));
+  if(drawn < curRows.length){
+    const d = document.createElement('div');
+    d.id = 'morebox';
+    d.innerHTML = `<button class="more">+ ${curRows.length-drawn}곳 더 보기</button>`;
+    list.appendChild(d);
+    d.querySelector('.more').onclick = ()=>{ d.remove(); appendChunk(); };
+    if('IntersectionObserver' in window){
+      const io = new IntersectionObserver(es=>{
+        if(es[0].isIntersecting){ io.disconnect(); if(document.getElementById('morebox')===d){ d.remove(); appendChunk(); } }
+      },{rootMargin:'500px 0px'});
+      io.observe(d);
+    }
+  }
+}
 function render(){
   const list = document.getElementById('list');
   let rows = items.filter(it=>
-    (fReg==='전체'||it.reg===fReg) && catMatch(it.cat,fCat) && (!fTag||it.tg===fTag) && (!favOnly||fav[it.i]) && (!fNoClosed||!closedToday(it)) &&
+    (fReg==='전체'||it.reg===fReg) && catMatch(it.cat,fCat) && tagHit(it,fTag) && (!favOnly||fav[it.i]) && (!fNoClosed||!it.ct) &&
     (!fTier || (fTier==='G' ? (it.gv!==null&&it.gv>=4.2&&typeof it.tb==='number'&&it.tb>=3.4) : it.t===fTier)) &&
     (!q || (it.n+' '+it.jp+' '+it.area+' '+it.cat+' '+it.note).toLowerCase().includes(q))
   );
@@ -501,53 +614,42 @@ function render(){
     return a.cat.localeCompare(b.cat,'ko') || (TRANK[a.t]-TRANK[b.t]) || (b.tb||0)-(a.tb||0);
   });
   shown = rows.length; setCnt();
+  list.innerHTML = '';
+  curRows = rows; drawn = 0;
   if(!rows.length){ list.innerHTML='<div class="empty">조건에 맞는 곳이 없어요.</div>'; return; }
-  list.innerHTML = rows.map(it=>{
-    const g = GROUPS[it.cat]||'food';
-    const tb = it.tb?`<span class="tb">타베 ${it.tb}</span>`:'';
-    const gg = it.gg?`<span class="gg">구글 ${esc(it.gg)}</span>`:'';
-    const hh = it.h&&it.h!=='—'?`<span class="hh">${esc(it.h)}</span>`:'';
-    const ci = closedInfo(it.h), ct = closedOn(it.h,new Date().getDay());
-    const ctag = ci.txt?`<span class="hh closed" title="정기 휴무일">🚫 ${esc(ci.txt)}</span>`:'';
-    return `<article class="card ${g}" data-i="${it.i}">
-      <div class="r1"><h3>${esc(it.n)}<span class="jp">${esc(it.jp)}</span></h3>
-        <div class="marks">
-          <button class="mk" data-f="${it.i}" aria-pressed="${fav[it.i]}" aria-label="찜">★</button>
-          <button class="mk v" data-v="${it.i}" aria-pressed="${vis[it.i]}" aria-label="가봄">✓</button>
-        </div></div>
-      <div class="meta"><span class="tag">${esc(it.reg)} · ${esc(it.area)}</span><span class="tag cat">${esc(it.cat)}</span>
-        ${it.cash==='1'?'<span class="tag cash">현금만</span>':''}${it.cash==='2'?'<span class="tag cash">현금 불가</span>':''}${it.tg==='L'?'<span class="tag loc">🔥 로컬·백명점</span>':''}${it.tg==='T'?'<span class="tag hot">⚠️ 관광객 핫플·웨이팅</span>':''}${it.tg==='R'?'<span class="tag req">📞 예약필수</span>':''}${it.t?`<span class="tag tier ${it.t}" title="${TIERNAME[it.t]}">${TIERLAB[it.t]}</span>`:''}${it.hk?'<span class="tag hk">🔥 백명점</span>':''}${ct?'<span class="tag closednow">오늘 휴무</span>':''}</div>
-      <div class="scores">${tb}${gg}${hh}${ctag}</div>
-      <p class="note">${esc(it.note)}</p>
-      <div class="acts">
-        <a class="map" href="https://www.google.com/maps/search/?api=1&query=${mapQ(it)}">구글맵</a>
-        <a class="dir" href="${dirURL(it)}" target="_blank" rel="noopener">🧭 길찾기</a>
-        <a href="https://tabelog.com/rstLst/?sw=${encodeURIComponent(it.jp||it.n)}">타베로그</a>
-        
-      </div></article>`;
-  }).join('');
-  list.querySelectorAll('.card').forEach(c=>{
-    c.querySelector('h3').onclick=()=>c.classList.toggle('open');
-    c.querySelector('.note').onclick=()=>c.classList.toggle('open');
-  });
-  list.querySelectorAll('[data-f]').forEach(b=>b.onclick=e=>{
-    e.stopPropagation();
-    const k=b.dataset.f; fav[k]=!fav[k];
-    b.setAttribute('aria-pressed',fav[k]);
-    store.set('f:'+k, fav[k]?'1':'0');
-    if(favOnly && !fav[k]){ render(); return; }
-    setCnt();
-  });
-  list.querySelectorAll('[data-v]').forEach(b=>b.onclick=e=>{
-    e.stopPropagation();
-    const k=b.dataset.v; vis[k]=!vis[k];
-    b.setAttribute('aria-pressed',vis[k]);
-    store.set('v:'+k, vis[k]?'1':'0');
-    setCnt();
-  });
-  }
+  appendChunk();
+}
 
-document.getElementById('q').addEventListener('input',e=>{ q=e.target.value.trim().toLowerCase(); render(); });
+/* ── 카드 조작은 목록 한 곳에서 위임으로 받는다(묶음 추가 때 다시 묶지 않는다) ── */
+document.getElementById('list').addEventListener('click', e=>{
+  const t = e.target;
+  const f = t.closest('[data-f]');
+  if(f){ e.stopPropagation(); const k=f.dataset.f; fav[k]=!fav[k];
+    f.setAttribute('aria-pressed',fav[k]); store.set('f:'+k, fav[k]?'1':'0');
+    if(favOnly && !fav[k]){ render(); return; } setCnt(); return; }
+  const v = t.closest('[data-v]');
+  if(v){ e.stopPropagation(); const k=v.dataset.v; vis[k]=!vis[k];
+    v.setAttribute('aria-pressed',vis[k]); store.set('v:'+k, vis[k]?'1':'0'); setCnt(); return; }
+  const p = t.closest('[data-pin]');
+  if(p){ e.stopPropagation();
+    const it=items[+p.dataset.pin], fr=document.getElementById('map');
+    if(!fr||it.lat==null||it.lng==null) return;
+    fr.src='embed/googlemap/'+(+it.lat).toFixed(6)+','+(+it.lng).toFixed(6)+',16';
+    document.getElementById('mapname').textContent=it.n;
+    document.getElementById('mapaddr').textContent='· '+it.area;
+    document.getElementById('maplink').href='https://www.google.com/maps/search/?api=1&query='+mapQ(it);
+    const dl=document.getElementById('dirlink'); if(dl) dl.href=dirURL(it);
+    fr.scrollIntoView({behavior:'smooth',block:'center'}); return; }
+  const card = t.closest('.card');
+  if(card && (t.closest('h3') || t.closest('.note'))) card.classList.toggle('open');
+});
+
+let qTimer=null;
+document.getElementById('q').addEventListener('input',e=>{
+  const v=e.target.value.trim().toLowerCase();
+  clearTimeout(qTimer);
+  qTimer=setTimeout(()=>{ q=v; render(); },120);
+});
 
 // ── 타베로그 百名店 전수 명부 ──
 let fRG='전체', rShown=0;
