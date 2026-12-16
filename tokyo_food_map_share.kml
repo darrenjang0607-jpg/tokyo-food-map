@@ -561,7 +561,7 @@
     </Placemark>
     <Placemark>
       <name>소바도코로 카메야 신주쿠</name>
-      <description><![CDATA[<b>권역</b> 니시신주쿠 · 니시신주쿠<br><b>카테고리</b> 소바 · <b>등급</b> C<br><b>평점</b> 타베로그 미표기 / 구글 4.2 (2,498)<br><b>대표 메뉴</b> 자루소바(모리) + 텐푸라 — 면은 나온 즉시, 소스는 반만 찍기<br><b>영업</b> 6:20~23:00 (일 휴무)<br><b>메모</b> 6시 20분 오픈 소바. 60박 아침 루틴의 기본값. · 西新宿1-2-10 · 도보 7분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%9D%E3%81%B0%E5%87%A6%E3%81%8B%E3%82%81%E3%82%84+%E6%96%B0%E5%AE%BF%E5%BA%97+%EB%8B%88%EC%8B%9C%EC%8B%A0%EC%A3%BC%EC%BF%A0+Tokyo">Google Maps에서 열기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%9D%E3%81%B0%E5%87%A6%E3%81%8B%E3%82%81%E3%82%84+%E6%96%B0%E5%AE%BF%E5%BA%97">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 니시신주쿠 · 니시신주쿠<br><b>카테고리</b> 소바 · <b>등급</b> C<br><b>평점</b> 타베로그 미표기 / 구글 4.2 (2,498)<br><b>대표 메뉴</b> 자루소바(모리) + 텐푸라 — 면은 나온 즉시, 소스는 반만 찍기<br><b>영업</b> 6:20~23:00 (일 휴무)<br><b>메모</b> 6시 20분 오픈 소바. 아침 루틴의 기본값. · 西新宿1-2-10 · 도보 7분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%9D%E3%81%B0%E5%87%A6%E3%81%8B%E3%82%81%E3%82%84+%E6%96%B0%E5%AE%BF%E5%BA%97+%EB%8B%88%EC%8B%9C%EC%8B%A0%EC%A3%BC%EC%BF%A0+Tokyo">Google Maps에서 열기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%9D%E3%81%B0%E5%87%A6%E3%81%8B%E3%82%81%E3%82%84+%E6%96%B0%E5%AE%BF%E5%BA%97">타베로그 검색</a>]]></description>
       <styleUrl>#tierC</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>소바도코로 카메야 신주쿠</value></Data>
@@ -579,7 +579,7 @@
     <Data name="tag"><value></value></Data>
     <Data name="hyakumeiten"><value></value></Data>
     <Data name="payment"><value></value></Data>
-    <Data name="note"><value>6시 20분 오픈 소바. 60박 아침 루틴의 기본값. · 西新宿1-2-10 · 도보 7분</value></Data>
+    <Data name="note"><value>6시 20분 오픈 소바. 아침 루틴의 기본값. · 西新宿1-2-10 · 도보 7분</value></Data>
     <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=%E3%81%9D%E3%81%B0%E5%87%A6%E3%81%8B%E3%82%81%E3%82%84+%E6%96%B0%E5%AE%BF%E5%BA%97+%EB%8B%88%EC%8B%9C%EC%8B%A0%EC%A3%BC%EC%BF%A0+Tokyo</value></Data>
     <Data name="tabelog_url"><value>https://tabelog.com/rstLst/?sw=%E3%81%9D%E3%81%B0%E5%87%A6%E3%81%8B%E3%82%81%E3%82%84+%E6%96%B0%E5%AE%BF%E5%BA%97</value></Data>
       </ExtendedData>
@@ -1401,7 +1401,7 @@
     </Placemark>
     <Placemark>
       <name>도쿄도청 남측 전망대</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 니시신주쿠<br><b>카테고리</b> 명소 · <b>등급</b> 비음식<br><b>평점</b> 타베로그 미표기 / 구글 4.7 (3,723)<br><b>대표 메뉴</b> 전망·입장 — 시간 지정·예약 여부 확인 — 일몰 30분 전이 가장 좋은 창<br><b>영업</b> 09:30~21:30<br><b>메모</b> 무료 전망대 — 60박의 기본값. 일몰엔 줄<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81+%E5%B1%95%E6%9C%9B%E5%AE%A4+%EB%8B%88%EC%8B%9C%EC%8B%A0%EC%A3%BC%EC%BF%A0+Tokyo">Google Maps에서 열기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81+%E5%B1%95%E6%9C%9B%E5%AE%A4">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 니시신주쿠<br><b>카테고리</b> 명소 · <b>등급</b> 비음식<br><b>평점</b> 타베로그 미표기 / 구글 4.7 (3,723)<br><b>대표 메뉴</b> 전망·입장 — 시간 지정·예약 여부 확인 — 일몰 30분 전이 가장 좋은 창<br><b>영업</b> 09:30~21:30<br><b>메모</b> 무료 전망대 — 일몰엔 줄<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81+%E5%B1%95%E6%9C%9B%E5%AE%A4+%EB%8B%88%EC%8B%9C%EC%8B%A0%EC%A3%BC%EC%BF%A0+Tokyo">Google Maps에서 열기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81+%E5%B1%95%E6%9C%9B%E5%AE%A4">타베로그 검색</a>]]></description>
       <styleUrl>#tierN</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>도쿄도청 남측 전망대</value></Data>
@@ -1419,7 +1419,7 @@
     <Data name="tag"><value></value></Data>
     <Data name="hyakumeiten"><value></value></Data>
     <Data name="payment"><value></value></Data>
-    <Data name="note"><value>무료 전망대 — 60박의 기본값. 일몰엔 줄</value></Data>
+    <Data name="note"><value>무료 전망대 — 일몰엔 줄</value></Data>
     <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81+%E5%B1%95%E6%9C%9B%E5%AE%A4+%EB%8B%88%EC%8B%9C%EC%8B%A0%EC%A3%BC%EC%BF%A0+Tokyo</value></Data>
     <Data name="tabelog_url"><value>https://tabelog.com/rstLst/?sw=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81+%E5%B1%95%E6%9C%9B%E5%AE%A4</value></Data>
       </ExtendedData>
