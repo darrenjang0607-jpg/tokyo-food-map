@@ -2593,7 +2593,7 @@
     </Placemark>
     <Placemark>
       <name>재패니즈 라멘 고칸</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 이케부쿠로<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.92 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월·화<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 8위 실측 · 와스파이스 미소라멘 · 2,000~2,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B8%E3%83%A3%E3%83%91%E3%83%8B%E3%83%BC%E3%82%BA+%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3+%E4%BA%94%E6%84%9F+%EC%9D%B4%EC%BC%80%EB%B6%80%EC%BF%A0%EB%A1%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.733080,139.717906">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%B8%E3%83%A3%E3%83%91%E3%83%8B%E3%83%BC%E3%82%BA+%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3+%E4%BA%94%E6%84%9F">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 이케부쿠로<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.92 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월·화<br><b>휴무</b> 월·화 휴무<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 8위 실측 · 와스파이스 미소라멘 · 2,000~2,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B8%E3%83%A3%E3%83%91%E3%83%8B%E3%83%BC%E3%82%BA+%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3+%E4%BA%94%E6%84%9F+%EC%9D%B4%EC%BC%80%EB%B6%80%EC%BF%A0%EB%A1%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.733080,139.717906">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%B8%E3%83%A3%E3%83%91%E3%83%8B%E3%83%BC%E3%82%BA+%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3+%E4%BA%94%E6%84%9F">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>재패니즈 라멘 고칸</value></Data>
@@ -2608,7 +2608,7 @@
     <Data name="menu_tip"><value>첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로</value></Data>
     <Data name="price_range"><value>¥2,000~2,999</value></Data>
     <Data name="hours"><value>휴: 월·화</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월·화 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2625,7 +2625,7 @@
     </Placemark>
     <Placemark>
       <name>시로쿠로</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 야하타야마<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.86 / 구글 미표시<br><b>대표 메뉴</b> 츠케소바 — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 15위 실측 · 냉제 츠케소바 · 八幡山역 1분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%BA%BA%E5%87%A6+%E3%81%97%E3%82%8D%E3%81%8F%E3%82%8D+%EC%95%BC%ED%95%98%ED%83%80%EC%95%BC%EB%A7%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.669762,139.615529">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%BA%BA%E5%87%A6+%E3%81%97%E3%82%8D%E3%81%8F%E3%82%8D">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 야하타야마<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.86 / 구글 미표시<br><b>대표 메뉴</b> 츠케소바 — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월<br><b>휴무</b> 월 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 15위 실측 · 냉제 츠케소바 · 八幡山역 1분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%BA%BA%E5%87%A6+%E3%81%97%E3%82%8D%E3%81%8F%E3%82%8D+%EC%95%BC%ED%95%98%ED%83%80%EC%95%BC%EB%A7%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.669762,139.615529">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%BA%BA%E5%87%A6+%E3%81%97%E3%82%8D%E3%81%8F%E3%82%8D">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>시로쿠로</value></Data>
@@ -2640,7 +2640,7 @@
     <Data name="menu_tip"><value>첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 월</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2657,7 +2657,7 @@
     </Placemark>
     <Placemark>
       <name>풋쿠</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 오기쿠보<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.84 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월·화<br><b>가격대</b> ¥1,100<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 19위 실측 · 미소라멘 1,100엔 · 荻窪역 10분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%91%B3%E5%99%8C%E3%81%A3%E5%AD%90+%E3%81%B5%E3%81%A3%E3%81%8F+%EC%98%A4%EA%B8%B0%EC%BF%A0%EB%B3%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.708374,139.614179">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%91%B3%E5%99%8C%E3%81%A3%E5%AD%90+%E3%81%B5%E3%81%A3%E3%81%8F">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 오기쿠보<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.84 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월·화<br><b>휴무</b> 월·화 휴무<br><b>가격대</b> ¥1,100<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 19위 실측 · 미소라멘 1,100엔 · 荻窪역 10분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%91%B3%E5%99%8C%E3%81%A3%E5%AD%90+%E3%81%B5%E3%81%A3%E3%81%8F+%EC%98%A4%EA%B8%B0%EC%BF%A0%EB%B3%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.708374,139.614179">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%91%B3%E5%99%8C%E3%81%A3%E5%AD%90+%E3%81%B5%E3%81%A3%E3%81%8F">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>풋쿠</value></Data>
@@ -2672,7 +2672,7 @@
     <Data name="menu_tip"><value>첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로</value></Data>
     <Data name="price_range"><value>¥1,100</value></Data>
     <Data name="hours"><value>휴: 월·화</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월·화 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2689,7 +2689,7 @@
     </Placemark>
     <Placemark>
       <name>오쿠사</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 요쓰야산초메<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.38 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 월·일<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 야키토리 도쿄 5위 실측 · 촬영금지 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%AA%E3%82%AA%E3%82%AF%E3%82%B5+%EC%9A%94%EC%93%B0%EC%95%BC%EC%82%B0%EC%B4%88%EB%A9%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.689104,139.722265">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%AA%E3%82%AA%E3%82%AF%E3%82%B5">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 요쓰야산초메<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.38 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 월·일<br><b>휴무</b> 일·월 휴무<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 야키토리 도쿄 5위 실측 · 촬영금지 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%AA%E3%82%AA%E3%82%AF%E3%82%B5+%EC%9A%94%EC%93%B0%EC%95%BC%EC%82%B0%EC%B4%88%EB%A9%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.689104,139.722265">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%AA%E3%82%AA%E3%82%AF%E3%82%B5">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>오쿠사</value></Data>
@@ -2704,7 +2704,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value>¥15,000~19,999</value></Data>
     <Data name="hours"><value>휴: 월·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·월 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2721,7 +2721,7 @@
     </Placemark>
     <Placemark>
       <name>츠구미안</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 고마고메<br><b>카테고리</b> 우나기 · <b>등급</b> S<br><b>평점</b> 타베로그 4.26 / 구글 미표시<br><b>대표 메뉴</b> 우나중 (장어덮밥) — 히츠마부시면 3단으로 나눠 먹기<br><b>영업</b> 휴: 월~목·일<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 우나기 백명점 2026 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B4%BB%E9%B0%BB%E3%81%AE%E5%BA%97+%E3%81%A4%E3%81%90%E3%81%BF%E5%BA%B5+%EA%B3%A0%EB%A7%88%EA%B3%A0%EB%A9%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.737909,139.752749">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%B4%BB%E9%B0%BB%E3%81%AE%E5%BA%97+%E3%81%A4%E3%81%90%E3%81%BF%E5%BA%B5">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 고마고메<br><b>카테고리</b> 우나기 · <b>등급</b> S<br><b>평점</b> 타베로그 4.26 / 구글 미표시<br><b>대표 메뉴</b> 우나중 (장어덮밥) — 히츠마부시면 3단으로 나눠 먹기<br><b>영업</b> 휴: 월~목·일<br><b>휴무</b> 일·월·화·수·목 휴무<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 우나기 백명점 2026 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B4%BB%E9%B0%BB%E3%81%AE%E5%BA%97+%E3%81%A4%E3%81%90%E3%81%BF%E5%BA%B5+%EA%B3%A0%EB%A7%88%EA%B3%A0%EB%A9%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.737909,139.752749">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%B4%BB%E9%B0%BB%E3%81%AE%E5%BA%97+%E3%81%A4%E3%81%90%E3%81%BF%E5%BA%B5">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>츠구미안</value></Data>
@@ -2736,7 +2736,7 @@
     <Data name="menu_tip"><value>히츠마부시면 3단으로 나눠 먹기</value></Data>
     <Data name="price_range"><value>¥15,000~19,999</value></Data>
     <Data name="hours"><value>휴: 월~목·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·월·화·수·목 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2753,7 +2753,7 @@
     </Placemark>
     <Placemark>
       <name>미타니</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 요쓰야<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.45 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 월·화<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 12위 실측 · 예약 2년 대기점<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%89%E8%B0%B7+%EC%9A%94%EC%93%B0%EC%95%BC+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.687536,139.727872">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E4%B8%89%E8%B0%B7">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 요쓰야<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.45 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 월·화<br><b>휴무</b> 월·화 휴무<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 12위 실측 · 예약 2년 대기점<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%89%E8%B0%B7+%EC%9A%94%EC%93%B0%EC%95%BC+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.687536,139.727872">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E4%B8%89%E8%B0%B7">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>미타니</value></Data>
@@ -2768,7 +2768,7 @@
     <Data name="menu_tip"><value>점심 코스가 저녁보다 합리적 — 예약 여부 먼저</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 월·화</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월·화 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2785,7 +2785,7 @@
     </Placemark>
     <Placemark>
       <name>스시쇼</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 요쓰야<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.43 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 일<br><b>가격대</b> ¥50,000~59,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Silver · 스시 도쿄 13위 실측 · 50,000~59,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%99%E3%81%97%E5%8C%A0+%EC%9A%94%EC%93%B0%EC%95%BC+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.685577,139.728319">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%99%E3%81%97%E5%8C%A0">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 요쓰야<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.43 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 일<br><b>휴무</b> 일 휴무<br><b>가격대</b> ¥50,000~59,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Silver · 스시 도쿄 13위 실측 · 50,000~59,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%99%E3%81%97%E5%8C%A0+%EC%9A%94%EC%93%B0%EC%95%BC+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.685577,139.728319">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%99%E3%81%97%E5%8C%A0">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>스시쇼</value></Data>
@@ -2800,7 +2800,7 @@
     <Data name="menu_tip"><value>점심 코스가 저녁보다 합리적 — 예약 여부 먼저</value></Data>
     <Data name="price_range"><value>¥50,000~59,999</value></Data>
     <Data name="hours"><value>휴: 일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2817,7 +2817,7 @@
     </Placemark>
     <Placemark>
       <name>토마토</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 오기쿠보<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 4.25 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 수·목<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 카레 도쿄 1위 실측 · 2,000~2,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%88%E3%83%9E%E3%83%88+%EC%98%A4%EA%B8%B0%EC%BF%A0%EB%B3%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.702469,139.619733">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%88%E3%83%9E%E3%83%88">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 오기쿠보<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 4.25 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 수·목<br><b>휴무</b> 수·목 휴무<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 카레 도쿄 1위 실측 · 2,000~2,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%88%E3%83%9E%E3%83%88+%EC%98%A4%EA%B8%B0%EC%BF%A0%EB%B3%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.702469,139.619733">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%88%E3%83%9E%E3%83%88">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>토마토</value></Data>
@@ -2832,7 +2832,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value>¥2,000~2,999</value></Data>
     <Data name="hours"><value>휴: 수·목</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>수·목 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2849,7 +2849,7 @@
     </Placemark>
     <Placemark>
       <name>루카</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 오쿠보<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.93 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 금·토·일·공휴일<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 카레 도쿄 2위 실측 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=SPICY+CURRY+%E9%AD%AF%E7%8F%88+%EC%98%A4%EC%BF%A0%EB%B3%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.698691,139.697725">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=SPICY+CURRY+%E9%AD%AF%E7%8F%88">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 오쿠보<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.93 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 금·토·일·공휴일<br><b>휴무</b> 일·금·토 휴무 · 공휴<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 카레 도쿄 2위 실측 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=SPICY+CURRY+%E9%AD%AF%E7%8F%88+%EC%98%A4%EC%BF%A0%EB%B3%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.698691,139.697725">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=SPICY+CURRY+%E9%AD%AF%E7%8F%88">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>루카</value></Data>
@@ -2864,7 +2864,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value>¥1,000~1,999</value></Data>
     <Data name="hours"><value>휴: 금·토·일·공휴일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·금·토 휴무 · 공휴</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2881,7 +2881,7 @@
     </Placemark>
     <Placemark>
       <name>혼카토리</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 오차노미즈<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.84 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 일·공휴일<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 7위 실측 · 좌석 7석<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9B%E3%83%B3%E3%82%AB%E3%83%88%E3%83%AA%E3%83%BC+%EC%98%A4%EC%B0%A8%EB%85%B8%EB%AF%B8%EC%A6%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.704157,139.765388">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%9B%E3%83%B3%E3%82%AB%E3%83%88%E3%83%AA%E3%83%BC">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 오차노미즈<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.84 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 일·공휴일<br><b>휴무</b> 일 휴무 · 공휴<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 7위 실측 · 좌석 7석<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9B%E3%83%B3%E3%82%AB%E3%83%88%E3%83%AA%E3%83%BC+%EC%98%A4%EC%B0%A8%EB%85%B8%EB%AF%B8%EC%A6%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.704157,139.765388">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%9B%E3%83%B3%E3%82%AB%E3%83%88%E3%83%AA%E3%83%BC">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>혼카토리</value></Data>
@@ -2896,7 +2896,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 일·공휴일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무 · 공휴</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2913,7 +2913,7 @@
     </Placemark>
     <Placemark>
       <name>몬카리</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 오쿠보<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.84 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 수·일<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 8위 실측 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Spice+Bar+%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%AA%E3%83%BC+%EC%98%A4%EC%BF%A0%EB%B3%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.698211,139.696103">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=Spice+Bar+%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%AA%E3%83%BC">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 오쿠보<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.84 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 수·일<br><b>휴무</b> 일·수 휴무<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 8위 실측 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Spice+Bar+%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%AA%E3%83%BC+%EC%98%A4%EC%BF%A0%EB%B3%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.698211,139.696103">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=Spice+Bar+%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%AA%E3%83%BC">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>몬카리</value></Data>
@@ -2928,7 +2928,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value>¥1,000~1,999</value></Data>
     <Data name="hours"><value>휴: 수·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·수 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -2945,7 +2945,7 @@
     </Placemark>
     <Placemark>
       <name>요시다 카레</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 오기쿠보<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.80 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 수·목·일<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 15위 실측 · 2,000~2,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%90%89%E7%94%B0%E3%82%AB%E3%83%AC%E3%83%BC+%EC%98%A4%EA%B8%B0%EC%BF%A0%EB%B3%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.706473,139.618131">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%90%89%E7%94%B0%E3%82%AB%E3%83%AC%E3%83%BC">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 오기쿠보<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.80 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 수·목·일<br><b>휴무</b> 일·수·목 휴무<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 15위 실측 · 2,000~2,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%90%89%E7%94%B0%E3%82%AB%E3%83%AC%E3%83%BC+%EC%98%A4%EA%B8%B0%EC%BF%A0%EB%B3%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.706473,139.618131">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%90%89%E7%94%B0%E3%82%AB%E3%83%AC%E3%83%BC">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>요시다 카레</value></Data>
@@ -2960,7 +2960,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value>¥2,000~2,999</value></Data>
     <Data name="hours"><value>휴: 수·목·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·수·목 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -3041,7 +3041,7 @@
     </Placemark>
     <Placemark>
       <name>고코치</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 고엔지<br><b>카테고리</b> 야키니쿠 · <b>등급</b> S<br><b>평점</b> 타베로그 4.10 / 구글 미표시<br><b>대표 메뉴</b> 로스·칼비 소금구이 → 와규 1~2점 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 휴: 월·화<br><b>가격대</b> ¥10,000~14,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 야키니쿠 도쿄 11위 실측 · 10,000~14,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AB%98%E5%86%86%E5%AF%BA+%E7%84%BC%E8%82%89%E3%81%93%E3%81%93%E3%81%A1+%E6%9C%AC%E5%BA%97+%EA%B3%A0%EC%97%94%EC%A7%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.707104,139.651516">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AB%98%E5%86%86%E5%AF%BA+%E7%84%BC%E8%82%89%E3%81%93%E3%81%93%E3%81%A1+%E6%9C%AC%E5%BA%97">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 고엔지<br><b>카테고리</b> 야키니쿠 · <b>등급</b> S<br><b>평점</b> 타베로그 4.10 / 구글 미표시<br><b>대표 메뉴</b> 로스·칼비 소금구이 → 와규 1~2점 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 휴: 월·화<br><b>휴무</b> 월·화 휴무<br><b>가격대</b> ¥10,000~14,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 야키니쿠 도쿄 11위 실측 · 10,000~14,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AB%98%E5%86%86%E5%AF%BA+%E7%84%BC%E8%82%89%E3%81%93%E3%81%93%E3%81%A1+%E6%9C%AC%E5%BA%97+%EA%B3%A0%EC%97%94%EC%A7%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.707104,139.651516">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AB%98%E5%86%86%E5%AF%BA+%E7%84%BC%E8%82%89%E3%81%93%E3%81%93%E3%81%A1+%E6%9C%AC%E5%BA%97">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>고코치</value></Data>
@@ -3056,7 +3056,7 @@
     <Data name="menu_tip"><value>부위는 점원 추천, 마무리 냉면·유케장</value></Data>
     <Data name="price_range"><value>¥10,000~14,999</value></Data>
     <Data name="hours"><value>휴: 월·화</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월·화 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -3073,7 +3073,7 @@
     </Placemark>
     <Placemark>
       <name>No.18</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 이케부쿠로<br><b>카테고리</b> 햄버거 · <b>등급</b> S<br><b>평점</b> 타베로그 3.69 / 구글 미표시<br><b>대표 메뉴</b> 클래식 버거 + 감자 — 패티 굽기·치즈 추가는 주문할 때<br><b>영업</b> 휴: 화<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 햄버거 도쿄 7위 실측 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=No.18+%EC%9D%B4%EC%BC%80%EB%B6%80%EC%BF%A0%EB%A1%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.733182,139.717929">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=No.18">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 이케부쿠로<br><b>카테고리</b> 햄버거 · <b>등급</b> S<br><b>평점</b> 타베로그 3.69 / 구글 미표시<br><b>대표 메뉴</b> 클래식 버거 + 감자 — 패티 굽기·치즈 추가는 주문할 때<br><b>영업</b> 휴: 화<br><b>휴무</b> 화 휴무<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 햄버거 도쿄 7위 실측 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=No.18+%EC%9D%B4%EC%BC%80%EB%B6%80%EC%BF%A0%EB%A1%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.733182,139.717929">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=No.18">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>No.18</value></Data>
@@ -3088,7 +3088,7 @@
     <Data name="menu_tip"><value>패티 굽기·치즈 추가는 주문할 때</value></Data>
     <Data name="price_range"><value>¥1,000~1,999</value></Data>
     <Data name="hours"><value>휴: 화</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>화 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -3169,7 +3169,7 @@
     </Placemark>
     <Placemark>
       <name>도로마미레 요츠야 본점</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 아라키초<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 3.69 / 구글 4.4 (508)<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 17:30~23:30 (금 ~24:00 · 토 16:00~ · 일 휴무)<br><b>휴무</b> 일·금·토 휴무<br><b>가격대</b> ¥6,000~7,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 焼き鳥 EAST 百名店 2026 — 荒木町 20 2F (아케보노바시역). 예산 6,000~7,999엔 · 월·일 휴무. 인기라 예약 권장<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E9%B3%A5%E3%81%A9%E3%82%8D%E3%81%BE%E3%81%BF%E3%82%8C+%E5%9B%9B%E8%B0%B7%E6%9C%AC%E5%BA%97+%EC%95%84%EB%9D%BC%ED%82%A4%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.690722,139.722531">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%84%BC%E9%B3%A5%E3%81%A9%E3%82%8D%E3%81%BE%E3%81%BF%E3%82%8C+%E5%9B%9B%E8%B0%B7%E6%9C%AC%E5%BA%97">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 아라키초<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 3.69 / 구글 4.4 (508)<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 17:30~23:30 (금 ~24:00 · 토 16:00~ · 일 휴무)<br><b>휴무</b> 일 휴무<br><b>가격대</b> ¥6,000~7,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 焼き鳥 EAST 百名店 2026 — 荒木町 20 2F (아케보노바시역). 예산 6,000~7,999엔 · 월·일 휴무. 인기라 예약 권장<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E9%B3%A5%E3%81%A9%E3%82%8D%E3%81%BE%E3%81%BF%E3%82%8C+%E5%9B%9B%E8%B0%B7%E6%9C%AC%E5%BA%97+%EC%95%84%EB%9D%BC%ED%82%A4%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.690722,139.722531">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%84%BC%E9%B3%A5%E3%81%A9%E3%82%8D%E3%81%BE%E3%81%BF%E3%82%8C+%E5%9B%9B%E8%B0%B7%E6%9C%AC%E5%BA%97">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>도로마미레 요츠야 본점</value></Data>
@@ -3184,7 +3184,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value>¥6,000~7,999</value></Data>
     <Data name="hours"><value>17:30~23:30 (금 ~24:00 · 토 16:00~ · 일 휴무)</value></Data>
-    <Data name="closed_days"><value>일·금·토 휴무</value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -3233,7 +3233,7 @@
     </Placemark>
     <Placemark>
       <name>돈카츠 돈타</name>
-      <description><![CDATA[<b>권역</b> 신주쿠 · 다카다노바바<br><b>카테고리</b> 돈카츠 · <b>등급</b> S<br><b>평점</b> 타베로그 3.76 / 구글 4.5 (843)<br><b>대표 메뉴</b> 로스카츠 정식 — 히레보다 로스, 소스·소금 반씩 — 밥 리필 확인<br><b>영업</b> 17:30~20:30 (수·금·토만 · 월·화·목·일 휴무)<br><b>휴무</b> 일·월·화·수·목·금·토 휴무<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> とんかつ 百名店 2026 — 高田 3-17-8 (다카다노바바역). 2,000~2,999엔 · 영업일이 적어 방문 전 확인 필수<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%A8%E3%82%93%E5%A4%AA+%EB%8B%A4%EC%B9%B4%EB%8B%A4%EB%85%B8%EB%B0%94%EB%B0%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.715484,139.706615">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%A8%E3%82%93%E5%A4%AA">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 신주쿠 · 다카다노바바<br><b>카테고리</b> 돈카츠 · <b>등급</b> S<br><b>평점</b> 타베로그 3.76 / 구글 4.5 (843)<br><b>대표 메뉴</b> 로스카츠 정식 — 히레보다 로스, 소스·소금 반씩 — 밥 리필 확인<br><b>영업</b> 17:30~20:30 (수·금·토만 · 월·화·목·일 휴무)<br><b>휴무</b> 일·월·화·목 휴무<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> とんかつ 百名店 2026 — 高田 3-17-8 (다카다노바바역). 2,000~2,999엔 · 영업일이 적어 방문 전 확인 필수<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%A8%E3%82%93%E5%A4%AA+%EB%8B%A4%EC%B9%B4%EB%8B%A4%EB%85%B8%EB%B0%94%EB%B0%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.715484,139.706615">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%A8%E3%82%93%E5%A4%AA">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>돈카츠 돈타</value></Data>
@@ -3248,7 +3248,7 @@
     <Data name="menu_tip"><value>히레보다 로스, 소스·소금 반씩 — 밥 리필 확인</value></Data>
     <Data name="price_range"><value>¥2,000~2,999</value></Data>
     <Data name="hours"><value>17:30~20:30 (수·금·토만 · 월·화·목·일 휴무)</value></Data>
-    <Data name="closed_days"><value>일·월·화·수·목·금·토 휴무</value></Data>
+    <Data name="closed_days"><value>일·월·화·목 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -5957,7 +5957,7 @@
     </Placemark>
     <Placemark>
       <name>국립신미술관</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 롯폰기<br><b>카테고리</b> 미술관 · <b>등급</b> 비음식<br><b>평점</b> 타베로그 미표기 / 구글 4.4 (23,836)<br><b>대표 메뉴</b> 전시 관람 (휴관일 확인) — 예약 시간 지정제인지 먼저<br><b>영업</b> 10:00~18:00 (금·토 ~20:00, 화 휴무)<br><b>휴무</b> 화·금·토 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>메모</b> 구로카와 기시의 초록 곡면 유리 — 전시+건축 자체가 볼거리. 롯폰기 7-22-2. 인스타 Dg7tNRBI1YM<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9B%BD%E7%AB%8B%E6%96%B0%E7%BE%8E%E8%A1%93%E9%A4%A8+%EB%A1%AF%ED%8F%B0%EA%B8%B0+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.665289,139.726374">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%9B%BD%E7%AB%8B%E6%96%B0%E7%BE%8E%E8%A1%93%E9%A4%A8">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 롯폰기<br><b>카테고리</b> 미술관 · <b>등급</b> 비음식<br><b>평점</b> 타베로그 미표기 / 구글 4.4 (23,836)<br><b>대표 메뉴</b> 전시 관람 (휴관일 확인) — 예약 시간 지정제인지 먼저<br><b>영업</b> 10:00~18:00 (금·토 ~20:00, 화 휴무)<br><b>휴무</b> 화 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>메모</b> 구로카와 기시의 초록 곡면 유리 — 전시+건축 자체가 볼거리. 롯폰기 7-22-2. 인스타 Dg7tNRBI1YM<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9B%BD%E7%AB%8B%E6%96%B0%E7%BE%8E%E8%A1%93%E9%A4%A8+%EB%A1%AF%ED%8F%B0%EA%B8%B0+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.665289,139.726374">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%9B%BD%E7%AB%8B%E6%96%B0%E7%BE%8E%E8%A1%93%E9%A4%A8">타베로그 검색</a>]]></description>
       <styleUrl>#tierN</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>국립신미술관</value></Data>
@@ -5972,7 +5972,7 @@
     <Data name="menu_tip"><value>예약 시간 지정제인지 먼저</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>10:00~18:00 (금·토 ~20:00, 화 휴무)</value></Data>
-    <Data name="closed_days"><value>화·금·토 휴무</value></Data>
+    <Data name="closed_days"><value>화 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value></value></Data>
     <Data name="payment"><value></value></Data>
@@ -6469,7 +6469,7 @@
     </Placemark>
     <Placemark>
       <name>카페 카조쿠</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 에비스<br><b>카테고리</b> 카페 · <b>등급</b> C<br><b>평점</b> 타베로그 미표기 / 구글 4.4 (149)<br><b>대표 메뉴</b> 타마고 산도 — 오전엔 모닝 세트, 오후엔 케이크 세트<br><b>영업</b> 07:00~18:00 (목~토 ~20:00 · 월·일 휴무)<br><b>휴무</b> 일·월·목·토 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>메모</b> 레트로 킷사텐 — 두툼한 타마고 산도, 흡연 가능. 에비스미나미 1-2-8 아마미야빌딩 B1F. 인스타 Dg9jNz3kQfO<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%8F%88%E7%90%B2%E5%AE%B6%E6%97%8F+%28coffee+family%29+%EC%97%90%EB%B9%84%EC%8A%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.646038,139.707680">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%8F%88%E7%90%B2%E5%AE%B6%E6%97%8F+%28coffee+family%29">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 에비스<br><b>카테고리</b> 카페 · <b>등급</b> C<br><b>평점</b> 타베로그 미표기 / 구글 4.4 (149)<br><b>대표 메뉴</b> 타마고 산도 — 오전엔 모닝 세트, 오후엔 케이크 세트<br><b>영업</b> 07:00~18:00 (목~토 ~20:00 · 월·일 휴무)<br><b>휴무</b> 일·월 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>메모</b> 레트로 킷사텐 — 두툼한 타마고 산도, 흡연 가능. 에비스미나미 1-2-8 아마미야빌딩 B1F. 인스타 Dg9jNz3kQfO<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%8F%88%E7%90%B2%E5%AE%B6%E6%97%8F+%28coffee+family%29+%EC%97%90%EB%B9%84%EC%8A%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.646038,139.707680">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%8F%88%E7%90%B2%E5%AE%B6%E6%97%8F+%28coffee+family%29">타베로그 검색</a>]]></description>
       <styleUrl>#tierC</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>카페 카조쿠</value></Data>
@@ -6484,7 +6484,7 @@
     <Data name="menu_tip"><value>오전엔 모닝 세트, 오후엔 케이크 세트</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>07:00~18:00 (목~토 ~20:00 · 월·일 휴무)</value></Data>
-    <Data name="closed_days"><value>일·월·목·토 휴무</value></Data>
+    <Data name="closed_days"><value>일·월 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value></value></Data>
     <Data name="payment"><value></value></Data>
@@ -6565,7 +6565,7 @@
     </Placemark>
     <Placemark>
       <name>이루카 도쿄 롯폰기</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 롯폰기<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.94 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 4위 실측 · 디너 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%85%A5%E9%B9%BFTOKYO+%E5%85%AD%E6%9C%AC%E6%9C%A8+%EB%A1%AF%ED%8F%B0%EA%B8%B0+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.664801,139.731641">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%85%A5%E9%B9%BFTOKYO+%E5%85%AD%E6%9C%AC%E6%9C%A8">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 롯폰기<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.94 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월<br><b>휴무</b> 월 휴무<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 4위 실측 · 디너 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%85%A5%E9%B9%BFTOKYO+%E5%85%AD%E6%9C%AC%E6%9C%A8+%EB%A1%AF%ED%8F%B0%EA%B8%B0+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.664801,139.731641">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%85%A5%E9%B9%BFTOKYO+%E5%85%AD%E6%9C%AC%E6%9C%A8">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>이루카 도쿄 롯폰기</value></Data>
@@ -6580,7 +6580,7 @@
     <Data name="menu_tip"><value>첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로</value></Data>
     <Data name="price_range"><value>¥1,000~1,999</value></Data>
     <Data name="hours"><value>휴: 월</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -6597,7 +6597,7 @@
     </Placemark>
     <Placemark>
       <name>마이카구라</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 지토세후나바시<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.85 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 17위 실측 · 中村屋 계보<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93MAIKAGURA+%EC%A7%80%ED%86%A0%EC%84%B8%ED%9B%84%EB%82%98%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.648062,139.618979">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93MAIKAGURA">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 지토세후나바시<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.85 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월<br><b>휴무</b> 월 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 17위 실측 · 中村屋 계보<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93MAIKAGURA+%EC%A7%80%ED%86%A0%EC%84%B8%ED%9B%84%EB%82%98%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.648062,139.618979">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93MAIKAGURA">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>마이카구라</value></Data>
@@ -6612,7 +6612,7 @@
     <Data name="menu_tip"><value>첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 월</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -6629,7 +6629,7 @@
     </Placemark>
     <Placemark>
       <name>니시카와</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 지토세후나바시<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.85 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월·화·수<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 18위 실측 · 주말 25명 대기(리뷰 실측)<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E8%A5%BF%E5%B7%9D+%EC%A7%80%ED%86%A0%EC%84%B8%ED%9B%84%EB%82%98%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.644221,139.618153">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E8%A5%BF%E5%B7%9D">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 지토세후나바시<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.85 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월·화·수<br><b>휴무</b> 월·화·수 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 18위 실측 · 주말 25명 대기(리뷰 실측)<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E8%A5%BF%E5%B7%9D+%EC%A7%80%ED%86%A0%EC%84%B8%ED%9B%84%EB%82%98%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.644221,139.618153">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E8%A5%BF%E5%B7%9D">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>니시카와</value></Data>
@@ -6644,7 +6644,7 @@
     <Data name="menu_tip"><value>첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 월·화·수</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월·화·수 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -6661,7 +6661,7 @@
     </Placemark>
     <Placemark>
       <name>야키토리 엔 es</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 롯폰기<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.28 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 일<br><b>가격대</b> ¥10,000~14,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키토리 도쿄 6위 실측 · 10,000~14,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=YAKITORI+%E7%87%83+es+%EB%A1%AF%ED%8F%B0%EA%B8%B0+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.663189,139.734341">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=YAKITORI+%E7%87%83+es">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 롯폰기<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.28 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 일<br><b>휴무</b> 일 휴무<br><b>가격대</b> ¥10,000~14,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키토리 도쿄 6위 실측 · 10,000~14,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=YAKITORI+%E7%87%83+es+%EB%A1%AF%ED%8F%B0%EA%B8%B0+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.663189,139.734341">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=YAKITORI+%E7%87%83+es">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>야키토리 엔 es</value></Data>
@@ -6676,7 +6676,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value>¥10,000~14,999</value></Data>
     <Data name="hours"><value>휴: 일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -6693,7 +6693,7 @@
     </Placemark>
     <Placemark>
       <name>에이키</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 에비스<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.25 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 일<br><b>가격대</b> ¥10,000~14,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키토리 도쿄 9위 실측 · 鳥しき 출신 · 10,000~14,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%8D%88%E8%BC%9D+%EC%97%90%EB%B9%84%EC%8A%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.645683,139.716808">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%8D%88%E8%BC%9D">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 에비스<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.25 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 일<br><b>휴무</b> 일 휴무<br><b>가격대</b> ¥10,000~14,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키토리 도쿄 9위 실측 · 鳥しき 출신 · 10,000~14,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%8D%88%E8%BC%9D+%EC%97%90%EB%B9%84%EC%8A%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.645683,139.716808">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%8D%88%E8%BC%9D">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>에이키</value></Data>
@@ -6708,7 +6708,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value>¥10,000~14,999</value></Data>
     <Data name="hours"><value>휴: 일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -6725,7 +6725,7 @@
     </Placemark>
     <Placemark>
       <name>히키타</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 에비스<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.24 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 화·수<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 야키토리 도쿄 10위 실측 · 마무리 소바·카키고오리<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%B2%E3%81%8D%E7%94%B0+%EC%97%90%EB%B9%84%EC%8A%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.645642,139.709821">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%B2%E3%81%8D%E7%94%B0">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 에비스<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.24 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 화·수<br><b>휴무</b> 화·수 휴무<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 야키토리 도쿄 10위 실측 · 마무리 소바·카키고오리<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%B2%E3%81%8D%E7%94%B0+%EC%97%90%EB%B9%84%EC%8A%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.645642,139.709821">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%B2%E3%81%8D%E7%94%B0">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>히키타</value></Data>
@@ -6740,7 +6740,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 화·수</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>화·수 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -6757,7 +6757,7 @@
     </Placemark>
     <Placemark>
       <name>시치도리메</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 히로오<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.21 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 토·일<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키토리 도쿄 11위 실측 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%97%E9%9D%92%E5%B1%B1+%E4%B8%83%E9%B3%A5%E7%9B%AE+%ED%9E%88%EB%A1%9C%EC%98%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.657143,139.718152">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%8D%97%E9%9D%92%E5%B1%B1+%E4%B8%83%E9%B3%A5%E7%9B%AE">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 히로오<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.21 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 토·일<br><b>휴무</b> 일·토 휴무<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키토리 도쿄 11위 실측 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%97%E9%9D%92%E5%B1%B1+%E4%B8%83%E9%B3%A5%E7%9B%AE+%ED%9E%88%EB%A1%9C%EC%98%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.657143,139.718152">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%8D%97%E9%9D%92%E5%B1%B1+%E4%B8%83%E9%B3%A5%E7%9B%AE">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>시치도리메</value></Data>
@@ -6772,7 +6772,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value>¥15,000~19,999</value></Data>
     <Data name="hours"><value>휴: 토·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·토 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -6789,7 +6789,7 @@
     </Placemark>
     <Placemark>
       <name>토리쿠</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 히로오<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.13 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 토·일<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 야키토리 도쿄 13위 실측 · 나고야 인기점 도쿄 진출<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E9%B3%A5%E7%A9%BA+%ED%9E%88%EB%A1%9C%EC%98%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.658716,139.718701">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%84%BC%E9%B3%A5%E7%A9%BA">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 히로오<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.13 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 토·일<br><b>휴무</b> 일·토 휴무<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 야키토리 도쿄 13위 실측 · 나고야 인기점 도쿄 진출<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E9%B3%A5%E7%A9%BA+%ED%9E%88%EB%A1%9C%EC%98%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.658716,139.718701">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%84%BC%E9%B3%A5%E7%A9%BA">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>토리쿠</value></Data>
@@ -6804,7 +6804,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 토·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·토 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -6917,7 +6917,7 @@
     </Placemark>
     <Placemark>
       <name>칼파시 시모키타</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 시모키타자와<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.83 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 목<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 9위 실측 · 下北沢역 1분 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Curry+Spice+Gelateria+KALPASI+%EC%8B%9C%EB%AA%A8%ED%82%A4%ED%83%80%EC%9E%90%EC%99%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.660908,139.668092">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=Curry+Spice+Gelateria+KALPASI">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 시모키타자와<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.83 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 목<br><b>휴무</b> 목 휴무<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 9위 실측 · 下北沢역 1분 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Curry+Spice+Gelateria+KALPASI+%EC%8B%9C%EB%AA%A8%ED%82%A4%ED%83%80%EC%9E%90%EC%99%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.660908,139.668092">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=Curry+Spice+Gelateria+KALPASI">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>칼파시 시모키타</value></Data>
@@ -6932,7 +6932,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value>¥1,000~1,999</value></Data>
     <Data name="hours"><value>휴: 목</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>목 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -6949,7 +6949,7 @@
     </Placemark>
     <Placemark>
       <name>마노스</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 니시다이산도<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.82 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 월<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 12위 실측 · 旧ヤム邸 계보<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%89%B5%E4%BD%9C%E3%82%AB%E3%83%AC%E3%83%BC+MANOS+%EB%8B%88%EC%8B%9C%EB%8B%A4%EC%9D%B4%EC%82%B0%EB%8F%84+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.648351,139.668623">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%89%B5%E4%BD%9C%E3%82%AB%E3%83%AC%E3%83%BC+MANOS">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 니시다이산도<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.82 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 월<br><b>휴무</b> 월 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 12위 실측 · 旧ヤム邸 계보<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%89%B5%E4%BD%9C%E3%82%AB%E3%83%AC%E3%83%BC+MANOS+%EB%8B%88%EC%8B%9C%EB%8B%A4%EC%9D%B4%EC%82%B0%EB%8F%84+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.648351,139.668623">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%89%B5%E4%BD%9C%E3%82%AB%E3%83%AC%E3%83%BC+MANOS">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>마노스</value></Data>
@@ -6964,7 +6964,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 월</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -7013,7 +7013,7 @@
     </Placemark>
     <Placemark>
       <name>모토요시</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 다이칸야마<br><b>카테고리</b> 텐푸라 · <b>등급</b> S<br><b>평점</b> 타베로그 4.04 / 구글 미표시<br><b>대표 메뉴</b> 텐푸라 코스 또는 런치 텐동 — 런치 텐동이 있으면 그쪽이 가성비<br><b>영업</b> 휴: 월·일<br><b>가격대</b> ¥30,000~39,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 텐푸라 도쿄 9위 실측 · 30,000~39,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A9%E3%81%B7%E3%82%89+%E5%85%83%E5%90%89+%EB%8B%A4%EC%9D%B4%EC%B9%B8%EC%95%BC%EB%A7%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.649535,139.707552">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%A4%A9%E3%81%B7%E3%82%89+%E5%85%83%E5%90%89">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 다이칸야마<br><b>카테고리</b> 텐푸라 · <b>등급</b> S<br><b>평점</b> 타베로그 4.04 / 구글 미표시<br><b>대표 메뉴</b> 텐푸라 코스 또는 런치 텐동 — 런치 텐동이 있으면 그쪽이 가성비<br><b>영업</b> 휴: 월·일<br><b>휴무</b> 일·월 휴무<br><b>가격대</b> ¥30,000~39,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 텐푸라 도쿄 9위 실측 · 30,000~39,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A9%E3%81%B7%E3%82%89+%E5%85%83%E5%90%89+%EB%8B%A4%EC%9D%B4%EC%B9%B8%EC%95%BC%EB%A7%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.649535,139.707552">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%A4%A9%E3%81%B7%E3%82%89+%E5%85%83%E5%90%89">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>모토요시</value></Data>
@@ -7028,7 +7028,7 @@
     <Data name="menu_tip"><value>런치 텐동이 있으면 그쪽이 가성비</value></Data>
     <Data name="price_range"><value>¥30,000~39,999</value></Data>
     <Data name="hours"><value>휴: 월·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·월 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -7141,7 +7141,7 @@
     </Placemark>
     <Placemark>
       <name>오구라야</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 이케지리오하시<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.74 / 구글 미표시<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 휴: 일<br><b>가격대</b> ¥6,000~7,999<br><b>태그</b> 📞 예약필수<br><b>메모</b> 이자카야 도쿄 12위 실측 · 나루토 해협 생선 · 6,000~7,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%AC%E8%8F%9C+%E3%81%8A%E3%81%90%E3%82%89%E5%AE%B6+%EC%9D%B4%EC%BC%80%EC%A7%80%EB%A6%AC%EC%98%A4%ED%95%98%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.649672,139.683468">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%97%AC%E8%8F%9C+%E3%81%8A%E3%81%90%E3%82%89%E5%AE%B6">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 이케지리오하시<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.74 / 구글 미표시<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 휴: 일<br><b>휴무</b> 일 휴무<br><b>가격대</b> ¥6,000~7,999<br><b>태그</b> 📞 예약필수<br><b>메모</b> 이자카야 도쿄 12위 실측 · 나루토 해협 생선 · 6,000~7,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%AC%E8%8F%9C+%E3%81%8A%E3%81%90%E3%82%89%E5%AE%B6+%EC%9D%B4%EC%BC%80%EC%A7%80%EB%A6%AC%EC%98%A4%ED%95%98%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.649672,139.683468">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%97%AC%E8%8F%9C+%E3%81%8A%E3%81%90%E3%82%89%E5%AE%B6">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>오구라야</value></Data>
@@ -7156,7 +7156,7 @@
     <Data name="menu_tip"><value>오토오시(자리세)·1인 1음료 여부 확인</value></Data>
     <Data name="price_range"><value>¥6,000~7,999</value></Data>
     <Data name="hours"><value>휴: 일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value></value></Data>
     <Data name="payment"><value></value></Data>
@@ -7237,7 +7237,7 @@
     </Placemark>
     <Placemark>
       <name>유지</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 시부야<br><b>카테고리</b> 야키니쿠 · <b>등급</b> S<br><b>평점</b> 타베로그 4.16 / 구글 미표시<br><b>대표 메뉴</b> 로스·칼비 소금구이 → 와규 1~2점 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 휴: 일·공휴일<br><b>가격대</b> ¥6,000~7,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키니쿠 도쿄 10위 실측 · 6,000~7,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%82%AD%E7%81%AB%E7%84%BC+%E3%82%86%E3%81%86%E3%81%98+%EC%8B%9C%EB%B6%80%EC%95%BC+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.662579,139.697330">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%82%AD%E7%81%AB%E7%84%BC+%E3%82%86%E3%81%86%E3%81%98">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 시부야<br><b>카테고리</b> 야키니쿠 · <b>등급</b> S<br><b>평점</b> 타베로그 4.16 / 구글 미표시<br><b>대표 메뉴</b> 로스·칼비 소금구이 → 와규 1~2점 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 휴: 일·공휴일<br><b>휴무</b> 일 휴무 · 공휴<br><b>가격대</b> ¥6,000~7,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키니쿠 도쿄 10위 실측 · 6,000~7,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%82%AD%E7%81%AB%E7%84%BC+%E3%82%86%E3%81%86%E3%81%98+%EC%8B%9C%EB%B6%80%EC%95%BC+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.662579,139.697330">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%82%AD%E7%81%AB%E7%84%BC+%E3%82%86%E3%81%86%E3%81%98">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>유지</value></Data>
@@ -7252,7 +7252,7 @@
     <Data name="menu_tip"><value>부위는 점원 추천, 마무리 냉면·유케장</value></Data>
     <Data name="price_range"><value>¥6,000~7,999</value></Data>
     <Data name="hours"><value>휴: 일·공휴일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무 · 공휴</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -8197,7 +8197,7 @@
     </Placemark>
     <Placemark>
       <name>요고로</name>
-      <description><![CDATA[<b>권역</b> 시부야·서부 · 기타산도<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.79 / 구글 4.3 (840)<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 11:30~15:45·18:00~19:45 (토 저녁 없음; 일·공휴일 휴무)<br><b>휴무</b> 일·토 휴무 · 공휴<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> ⚠️ 관광객 핫플·웨이팅<br><b>百名店</b> 수록<br><b>메모</b> カレー TOKYO 百名店 2026 — 渋谷区神宮前２丁目２０−１０ 1F. 기타산도 3.79 — 리뷰 1,938·저장 9.8만. 예산 1,000~1,999엔, 일·공휴일 휴무<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A8%E3%82%B4%E3%83%AD%E3%82%A6+%EA%B8%B0%ED%83%80%EC%82%B0%EB%8F%84+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.674251,139.710947">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%A8%E3%82%B4%E3%83%AD%E3%82%A6">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 시부야·서부 · 기타산도<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.79 / 구글 4.3 (840)<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 11:30~15:45·18:00~19:45 (토 저녁 없음; 일·공휴일 휴무)<br><b>휴무</b> 일 휴무 · 공휴<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> ⚠️ 관광객 핫플·웨이팅<br><b>百名店</b> 수록<br><b>메모</b> カレー TOKYO 百名店 2026 — 渋谷区神宮前２丁目２０−１０ 1F. 기타산도 3.79 — 리뷰 1,938·저장 9.8만. 예산 1,000~1,999엔, 일·공휴일 휴무<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A8%E3%82%B4%E3%83%AD%E3%82%A6+%EA%B8%B0%ED%83%80%EC%82%B0%EB%8F%84+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.674251,139.710947">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%A8%E3%82%B4%E3%83%AD%E3%82%A6">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>요고로</value></Data>
@@ -8212,7 +8212,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value>¥1,000~1,999</value></Data>
     <Data name="hours"><value>11:30~15:45·18:00~19:45 (토 저녁 없음; 일·공휴일 휴무)</value></Data>
-    <Data name="closed_days"><value>일·토 휴무 · 공휴</value></Data>
+    <Data name="closed_days"><value>일 휴무 · 공휴</value></Data>
     <Data name="tag"><value>⚠️ 관광객 핫플·웨이팅</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -10025,7 +10025,7 @@
     </Placemark>
     <Placemark>
       <name>카페 드 람브르</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 긴자<br><b>카테고리</b> 카페 · <b>등급</b> S<br><b>평점</b> 타베로그 3.76 / 구글 4.3 (1,970)<br><b>대표 메뉴</b> 핸드드립 커피 + 케이크·토스트 — 오전엔 모닝 세트, 오후엔 케이크 세트<br><b>영업</b> 11:00~20:00 (일 ~18:00 · 월 휴무)<br><b>휴무</b> 일·월 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 1948년 창업 긴자 커피 명소 — 핸드드립·琥珀の女王(블랑 에 누아르). 커피만 제공·예약 불가. 喫茶店 百名店 2026. 銀座 8-10-15 SBM빌딩 1F<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB+%EA%B8%B4%EC%9E%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.667922,139.762298">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 긴자<br><b>카테고리</b> 카페 · <b>등급</b> S<br><b>평점</b> 타베로그 3.76 / 구글 4.3 (1,970)<br><b>대표 메뉴</b> 핸드드립 커피 + 케이크·토스트 — 오전엔 모닝 세트, 오후엔 케이크 세트<br><b>영업</b> 11:00~20:00 (일 ~18:00 · 월 휴무)<br><b>휴무</b> 월 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 1948년 창업 긴자 커피 명소 — 핸드드립·琥珀の女王(블랑 에 누아르). 커피만 제공·예약 불가. 喫茶店 百名店 2026. 銀座 8-10-15 SBM빌딩 1F<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB+%EA%B8%B4%EC%9E%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.667922,139.762298">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>카페 드 람브르</value></Data>
@@ -10040,7 +10040,7 @@
     <Data name="menu_tip"><value>오전엔 모닝 세트, 오후엔 케이크 세트</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>11:00~20:00 (일 ~18:00 · 월 휴무)</value></Data>
-    <Data name="closed_days"><value>일·월 휴무</value></Data>
+    <Data name="closed_days"><value>월 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -10889,7 +10889,7 @@
     </Placemark>
     <Placemark>
       <name>니혼바시 돈카츠 하지메</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 무로마치<br><b>카테고리</b> 돈카츠 · <b>등급</b> C<br><b>평점</b> 타베로그 미표기 / 구글 4.2 (1,311)<br><b>대표 메뉴</b> 카츠동 — 히레보다 로스, 소스·소금 반씩 — 밥 리필 확인<br><b>영업</b> 11:00~21:00 (토·일 10:00~, 월 휴무)<br><b>휴무</b> 일·월·토 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>메모</b> 두툼한 돈카츠·카츠동 — 소스가 밥에 스며드는 스타일. 무로마치 1-13-9 이케다빌딩 1F. 인스타 Dg9pdvOkm23<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4+%E4%B8%80+%EB%AC%B4%EB%A1%9C%EB%A7%88%EC%B9%98+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.686425,139.775473">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%97%A5%E6%9C%AC%E6%A9%8B%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4+%E4%B8%80">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 무로마치<br><b>카테고리</b> 돈카츠 · <b>등급</b> C<br><b>평점</b> 타베로그 미표기 / 구글 4.2 (1,311)<br><b>대표 메뉴</b> 카츠동 — 히레보다 로스, 소스·소금 반씩 — 밥 리필 확인<br><b>영업</b> 11:00~21:00 (토·일 10:00~, 월 휴무)<br><b>휴무</b> 월 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>메모</b> 두툼한 돈카츠·카츠동 — 소스가 밥에 스며드는 스타일. 무로마치 1-13-9 이케다빌딩 1F. 인스타 Dg9pdvOkm23<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4+%E4%B8%80+%EB%AC%B4%EB%A1%9C%EB%A7%88%EC%B9%98+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.686425,139.775473">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%97%A5%E6%9C%AC%E6%A9%8B%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4+%E4%B8%80">타베로그 검색</a>]]></description>
       <styleUrl>#tierC</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>니혼바시 돈카츠 하지메</value></Data>
@@ -10904,7 +10904,7 @@
     <Data name="menu_tip"><value>히레보다 로스, 소스·소금 반씩 — 밥 리필 확인</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>11:00~21:00 (토·일 10:00~, 월 휴무)</value></Data>
-    <Data name="closed_days"><value>일·월·토 휴무</value></Data>
+    <Data name="closed_days"><value>월 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value></value></Data>
     <Data name="payment"><value></value></Data>
@@ -11209,7 +11209,7 @@
     </Placemark>
     <Placemark>
       <name>しじみ 중화소바 코하쿠</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 잣시키<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.93 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 일·공휴일<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 6위 실측 · 완전예약제 · 雑色역(오타구) 도보 5분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%8D%E9%81%93%E6%B9%96%E3%81%97%E3%81%98%E3%81%BF%E4%B8%AD%E8%8F%AF%E8%95%8E%E9%BA%A6+%E7%90%A5%E7%8F%80+%E6%9D%B1%E4%BA%AC%E6%9C%AC%E5%BA%97+%EC%9E%A3%EC%8B%9C%ED%82%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.551247,139.711187">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%AE%8D%E9%81%93%E6%B9%96%E3%81%97%E3%81%98%E3%81%BF%E4%B8%AD%E8%8F%AF%E8%95%8E%E9%BA%A6+%E7%90%A5%E7%8F%80+%E6%9D%B1%E4%BA%AC%E6%9C%AC%E5%BA%97">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 잣시키<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.93 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 일·공휴일<br><b>휴무</b> 일 휴무 · 공휴<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 6위 실측 · 완전예약제 · 雑色역(오타구) 도보 5분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%8D%E9%81%93%E6%B9%96%E3%81%97%E3%81%98%E3%81%BF%E4%B8%AD%E8%8F%AF%E8%95%8E%E9%BA%A6+%E7%90%A5%E7%8F%80+%E6%9D%B1%E4%BA%AC%E6%9C%AC%E5%BA%97+%EC%9E%A3%EC%8B%9C%ED%82%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.551247,139.711187">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%AE%8D%E9%81%93%E6%B9%96%E3%81%97%E3%81%98%E3%81%BF%E4%B8%AD%E8%8F%AF%E8%95%8E%E9%BA%A6+%E7%90%A5%E7%8F%80+%E6%9D%B1%E4%BA%AC%E6%9C%AC%E5%BA%97">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>しじみ 중화소바 코하쿠</value></Data>
@@ -11224,7 +11224,7 @@
     <Data name="menu_tip"><value>첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 일·공휴일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무 · 공휴</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11241,7 +11241,7 @@
     </Placemark>
     <Placemark>
       <name>다가노</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 에바라나카노부<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.88 / 구글 미표시<br><b>대표 메뉴</b> 츠케소바 — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 수<br><b>가격대</b> ¥1,100<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 11위 실측 · 아와구니 소금 츠케소바 1,100엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E5%A4%9A%E8%B3%80%E9%87%8E+%EC%97%90%EB%B0%94%EB%9D%BC%EB%82%98%EC%B9%B4%EB%85%B8%EB%B6%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.609716,139.711559">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E5%A4%9A%E8%B3%80%E9%87%8E">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 에바라나카노부<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.88 / 구글 미표시<br><b>대표 메뉴</b> 츠케소바 — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 수<br><b>휴무</b> 수 휴무<br><b>가격대</b> ¥1,100<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 11위 실측 · 아와구니 소금 츠케소바 1,100엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E5%A4%9A%E8%B3%80%E9%87%8E+%EC%97%90%EB%B0%94%EB%9D%BC%EB%82%98%EC%B9%B4%EB%85%B8%EB%B6%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.609716,139.711559">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E5%A4%9A%E8%B3%80%E9%87%8E">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>다가노</value></Data>
@@ -11256,7 +11256,7 @@
     <Data name="menu_tip"><value>첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로</value></Data>
     <Data name="price_range"><value>¥1,100</value></Data>
     <Data name="hours"><value>휴: 수</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>수 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11305,7 +11305,7 @@
     </Placemark>
     <Placemark>
       <name>토리바야시</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아자부주반<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.19 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 일<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 야키토리 도쿄 12위 실측 · 2025년 개점 인기점<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%85%89%E5%9B%83%E5%AD%90+%EC%95%84%EC%9E%90%EB%B6%80%EC%A3%BC%EB%B0%98+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.656742,139.734206">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%85%89%E5%9B%83%E5%AD%90">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아자부주반<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.19 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 일<br><b>휴무</b> 일 휴무<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 야키토리 도쿄 12위 실측 · 2025년 개점 인기점<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%85%89%E5%9B%83%E5%AD%90+%EC%95%84%EC%9E%90%EB%B6%80%EC%A3%BC%EB%B0%98+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.656742,139.734206">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%85%89%E5%9B%83%E5%AD%90">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>토리바야시</value></Data>
@@ -11320,7 +11320,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11337,7 +11337,7 @@
     </Placemark>
     <Placemark>
       <name>미즈키</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 시로카네다이<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.12 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 수·목<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 鳥料理 백명점 2025 · 야키토리 도쿄 14위 실측 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B0%B4%E3%81%A5%E3%81%8D+%EC%8B%9C%EB%A1%9C%EC%B9%B4%EB%84%A4%EB%8B%A4%EC%9D%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.644302,139.721378">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%B0%B4%E3%81%A5%E3%81%8D">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 시로카네다이<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.12 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 수·목<br><b>휴무</b> 수·목 휴무<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 鳥料理 백명점 2025 · 야키토리 도쿄 14위 실측 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B0%B4%E3%81%A5%E3%81%8D+%EC%8B%9C%EB%A1%9C%EC%B9%B4%EB%84%A4%EB%8B%A4%EC%9D%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.644302,139.721378">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%B0%B4%E3%81%A5%E3%81%8D">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>미즈키</value></Data>
@@ -11352,7 +11352,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value>¥15,000~19,999</value></Data>
     <Data name="hours"><value>휴: 수·목</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>수·목 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11401,7 +11401,7 @@
     </Placemark>
     <Placemark>
       <name>이시이 히나</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아자부주반<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.06 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 월·일<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키토리 도쿄 17위 실측 · 오사카 鳥匠いし井 계보<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%B3%A5%E5%8C%A0%E3%81%84%E3%81%97%E4%BA%95%E3%81%B2%E3%81%AA+%EC%95%84%EC%9E%90%EB%B6%80%EC%A3%BC%EB%B0%98+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.650019,139.733241">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%B3%A5%E5%8C%A0%E3%81%84%E3%81%97%E4%BA%95%E3%81%B2%E3%81%AA">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아자부주반<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 4.06 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 월·일<br><b>휴무</b> 일·월 휴무<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키토리 도쿄 17위 실측 · 오사카 鳥匠いし井 계보<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%B3%A5%E5%8C%A0%E3%81%84%E3%81%97%E4%BA%95%E3%81%B2%E3%81%AA+%EC%95%84%EC%9E%90%EB%B6%80%EC%A3%BC%EB%B0%98+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.650019,139.733241">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%B3%A5%E5%8C%A0%E3%81%84%E3%81%97%E4%BA%95%E3%81%B2%E3%81%AA">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>이시이 히나</value></Data>
@@ -11416,7 +11416,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 월·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·월 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11433,7 +11433,7 @@
     </Placemark>
     <Placemark>
       <name>치토리</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 롯폰기잇초메<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 3.99 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 일·공휴일<br><b>가격대</b> ¥20,000~29,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 鳥料理 백명점 2025 · 20,000~29,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%B0%E5%9C%9F%E9%87%8C+%EB%A1%AF%ED%8F%B0%EA%B8%B0%EC%9E%87%EC%B4%88%EB%A9%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.663247,139.736277">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%9C%B0%E5%9C%9F%E9%87%8C">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 롯폰기잇초메<br><b>카테고리</b> 야키토리 · <b>등급</b> S<br><b>평점</b> 타베로그 3.99 / 구글 미표시<br><b>대표 메뉴</b> 모모·네기마·츠쿠네 5~7본 — おまかせ로 맡기고 마무리 1~2본 추가<br><b>영업</b> 휴: 일·공휴일<br><b>휴무</b> 일 휴무 · 공휴<br><b>가격대</b> ¥20,000~29,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 鳥料理 백명점 2025 · 20,000~29,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%B0%E5%9C%9F%E9%87%8C+%EB%A1%AF%ED%8F%B0%EA%B8%B0%EC%9E%87%EC%B4%88%EB%A9%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.663247,139.736277">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%9C%B0%E5%9C%9F%E9%87%8C">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>치토리</value></Data>
@@ -11448,7 +11448,7 @@
     <Data name="menu_tip"><value>おまかせ로 맡기고 마무리 1~2본 추가</value></Data>
     <Data name="price_range"><value>¥20,000~29,999</value></Data>
     <Data name="hours"><value>휴: 일·공휴일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무 · 공휴</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11529,7 +11529,7 @@
     </Placemark>
     <Placemark>
       <name>잇코</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 히가시긴자<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.62 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 수<br><b>가격대</b> ¥60,000~79,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 2위 실측 · 60,000~79,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AE%A8+%E4%B8%80%E5%B9%B8+%ED%9E%88%EA%B0%80%EC%8B%9C%EA%B8%B4%EC%9E%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.669498,139.765488">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AE%A8+%E4%B8%80%E5%B9%B8">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 히가시긴자<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.62 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 수<br><b>휴무</b> 수 휴무<br><b>가격대</b> ¥60,000~79,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 2위 실측 · 60,000~79,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AE%A8+%E4%B8%80%E5%B9%B8+%ED%9E%88%EA%B0%80%EC%8B%9C%EA%B8%B4%EC%9E%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.669498,139.765488">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AE%A8+%E4%B8%80%E5%B9%B8">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>잇코</value></Data>
@@ -11544,7 +11544,7 @@
     <Data name="menu_tip"><value>점심 코스가 저녁보다 합리적 — 예약 여부 먼저</value></Data>
     <Data name="price_range"><value>¥60,000~79,999</value></Data>
     <Data name="hours"><value>휴: 수</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>수 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11561,7 +11561,7 @@
     </Placemark>
     <Placemark>
       <name>덴모토</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아카바시키<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.60 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 수·일<br><b>가격대</b> ¥60,000~79,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 3위 실측 · 60,000~79,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E9%BA%BB%E5%B8%83+%E5%A4%A9%E6%9C%AC+%EC%95%84%EC%B9%B4%EB%B0%94%EC%8B%9C%ED%82%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.657310,139.743447">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%9D%B1%E9%BA%BB%E5%B8%83+%E5%A4%A9%E6%9C%AC">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아카바시키<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.60 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 수·일<br><b>휴무</b> 일·수 휴무<br><b>가격대</b> ¥60,000~79,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 3위 실측 · 60,000~79,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E9%BA%BB%E5%B8%83+%E5%A4%A9%E6%9C%AC+%EC%95%84%EC%B9%B4%EB%B0%94%EC%8B%9C%ED%82%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.657310,139.743447">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%9D%B1%E9%BA%BB%E5%B8%83+%E5%A4%A9%E6%9C%AC">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>덴모토</value></Data>
@@ -11576,7 +11576,7 @@
     <Data name="menu_tip"><value>점심 코스가 저녁보다 합리적 — 예약 여부 먼저</value></Data>
     <Data name="price_range"><value>¥60,000~79,999</value></Data>
     <Data name="hours"><value>휴: 수·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·수 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11593,7 +11593,7 @@
     </Placemark>
     <Placemark>
       <name>아라이</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 히가시긴자<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.59 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 수<br><b>가격대</b> ¥50,000~59,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 4위 실측 · 50,000~59,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AE%A8+%E3%81%82%E3%82%89%E3%81%84+%ED%9E%88%EA%B0%80%EC%8B%9C%EA%B8%B4%EC%9E%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.668072,139.762714">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AE%A8+%E3%81%82%E3%82%89%E3%81%84">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 히가시긴자<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.59 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 수<br><b>휴무</b> 수 휴무<br><b>가격대</b> ¥50,000~59,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 4위 실측 · 50,000~59,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AE%A8+%E3%81%82%E3%82%89%E3%81%84+%ED%9E%88%EA%B0%80%EC%8B%9C%EA%B8%B4%EC%9E%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.668072,139.762714">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AE%A8+%E3%81%82%E3%82%89%E3%81%84">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>아라이</value></Data>
@@ -11608,7 +11608,7 @@
     <Data name="menu_tip"><value>점심 코스가 저녁보다 합리적 — 예약 여부 먼저</value></Data>
     <Data name="price_range"><value>¥50,000~59,999</value></Data>
     <Data name="hours"><value>휴: 수</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>수 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11625,7 +11625,7 @@
     </Placemark>
     <Placemark>
       <name>사이토</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 롯폰기잇초메<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.58 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 일·공휴일<br><b>가격대</b> ¥50,000~59,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 5위 실측 · 50,000~59,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AE%A8+%E3%81%95%E3%81%84%E3%81%A8%E3%81%86+%EB%A1%AF%ED%8F%B0%EA%B8%B0%EC%9E%87%EC%B4%88%EB%A9%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.665377,139.739588">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AE%A8+%E3%81%95%E3%81%84%E3%81%A8%E3%81%86">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 롯폰기잇초메<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.58 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 일·공휴일<br><b>휴무</b> 일 휴무 · 공휴<br><b>가격대</b> ¥50,000~59,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 5위 실측 · 50,000~59,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AE%A8+%E3%81%95%E3%81%84%E3%81%A8%E3%81%86+%EB%A1%AF%ED%8F%B0%EA%B8%B0%EC%9E%87%EC%B4%88%EB%A9%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.665377,139.739588">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AE%A8+%E3%81%95%E3%81%84%E3%81%A8%E3%81%86">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>사이토</value></Data>
@@ -11640,7 +11640,7 @@
     <Data name="menu_tip"><value>점심 코스가 저녁보다 합리적 — 예약 여부 먼저</value></Data>
     <Data name="price_range"><value>¥50,000~59,999</value></Data>
     <Data name="hours"><value>휴: 일·공휴일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무 · 공휴</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11657,7 +11657,7 @@
     </Placemark>
     <Placemark>
       <name>시마즈</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 시로카네타카나와<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.54 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 월·일<br><b>가격대</b> ¥40,000~49,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 6위 실측 · 40,000~49,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B3%B6%E6%B4%A5+%EC%8B%9C%EB%A1%9C%EC%B9%B4%EB%84%A4%ED%83%80%EC%B9%B4%EB%82%98%EC%99%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.643167,139.733639">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%B3%B6%E6%B4%A5">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 시로카네타카나와<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.54 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 월·일<br><b>휴무</b> 일·월 휴무<br><b>가격대</b> ¥40,000~49,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 스시 도쿄 6위 실측 · 40,000~49,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B3%B6%E6%B4%A5+%EC%8B%9C%EB%A1%9C%EC%B9%B4%EB%84%A4%ED%83%80%EC%B9%B4%EB%82%98%EC%99%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.643167,139.733639">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%B3%B6%E6%B4%A5">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>시마즈</value></Data>
@@ -11672,7 +11672,7 @@
     <Data name="menu_tip"><value>점심 코스가 저녁보다 합리적 — 예약 여부 먼저</value></Data>
     <Data name="price_range"><value>¥40,000~49,999</value></Data>
     <Data name="hours"><value>휴: 월·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·월 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11721,7 +11721,7 @@
     </Placemark>
     <Placemark>
       <name>하시모토</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 신토미초<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.48 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 화·수<br><b>가격대</b> ¥40,000~49,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Silver · 스시 도쿄 10위 실측 · 40,000~49,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AE%A8+%E3%81%AF%E3%81%97%E3%82%82%E3%81%A8+%EC%8B%A0%ED%86%A0%EB%AF%B8%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.672930,139.774469">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AE%A8+%E3%81%AF%E3%81%97%E3%82%82%E3%81%A8">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 신토미초<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.48 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 화·수<br><b>휴무</b> 화·수 휴무<br><b>가격대</b> ¥40,000~49,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Silver · 스시 도쿄 10위 실측 · 40,000~49,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AE%A8+%E3%81%AF%E3%81%97%E3%82%82%E3%81%A8+%EC%8B%A0%ED%86%A0%EB%AF%B8%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.672930,139.774469">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AE%A8+%E3%81%AF%E3%81%97%E3%82%82%E3%81%A8">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>하시모토</value></Data>
@@ -11736,7 +11736,7 @@
     <Data name="menu_tip"><value>점심 코스가 저녁보다 합리적 — 예약 여부 먼저</value></Data>
     <Data name="price_range"><value>¥40,000~49,999</value></Data>
     <Data name="hours"><value>휴: 화·수</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>화·수 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11785,7 +11785,7 @@
     </Placemark>
     <Placemark>
       <name>류지로</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 가이엔마에<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.41 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 일·공휴일<br><b>가격대</b> ¥30,000~39,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Silver · 스시 도쿄 14위 실측 · 30,000~39,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AE%A8+%E9%BE%8D%E6%AC%A1%E9%83%8E+%EA%B0%80%EC%9D%B4%EC%97%94%EB%A7%88%EC%97%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.671313,139.721043">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AE%A8+%E9%BE%8D%E6%AC%A1%E9%83%8E">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 가이엔마에<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 4.41 / 구글 미표시<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 휴: 일·공휴일<br><b>휴무</b> 일 휴무 · 공휴<br><b>가격대</b> ¥30,000~39,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Silver · 스시 도쿄 14위 실측 · 30,000~39,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AE%A8+%E9%BE%8D%E6%AC%A1%E9%83%8E+%EA%B0%80%EC%9D%B4%EC%97%94%EB%A7%88%EC%97%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.671313,139.721043">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AE%A8+%E9%BE%8D%E6%AC%A1%E9%83%8E">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>류지로</value></Data>
@@ -11800,7 +11800,7 @@
     <Data name="menu_tip"><value>점심 코스가 저녁보다 합리적 — 예약 여부 먼저</value></Data>
     <Data name="price_range"><value>¥30,000~39,999</value></Data>
     <Data name="hours"><value>휴: 일·공휴일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무 · 공휴</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -11849,7 +11849,7 @@
     </Placemark>
     <Placemark>
       <name>요스가샤</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 미타<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.83 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 일·공휴일<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>메모</b> 카레 도쿄 10위 실측 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%88%E3%81%99%E3%81%8C%E8%88%8E+%EB%AF%B8%ED%83%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.648518,139.750532">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%88%E3%81%99%E3%81%8C%E8%88%8E">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 미타<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.83 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 일·공휴일<br><b>휴무</b> 일 휴무 · 공휴<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>메모</b> 카레 도쿄 10위 실측 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%88%E3%81%99%E3%81%8C%E8%88%8E+%EB%AF%B8%ED%83%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.648518,139.750532">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%88%E3%81%99%E3%81%8C%E8%88%8E">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>요스가샤</value></Data>
@@ -11864,7 +11864,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value>¥1,000~1,999</value></Data>
     <Data name="hours"><value>휴: 일·공휴일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무 · 공휴</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value></value></Data>
     <Data name="payment"><value></value></Data>
@@ -11913,7 +11913,7 @@
     </Placemark>
     <Placemark>
       <name>혼세키테이</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 신니혼바시<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.81 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 일<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 13위 실측 · 키마카레 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%AC%E7%9F%B3%E4%BA%AD+%EC%8B%A0%EB%8B%88%ED%98%BC%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.688658,139.770972">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%9C%AC%E7%9F%B3%E4%BA%AD">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 신니혼바시<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.81 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 일<br><b>휴무</b> 일 휴무<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 13위 실측 · 키마카레 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%AC%E7%9F%B3%E4%BA%AD+%EC%8B%A0%EB%8B%88%ED%98%BC%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.688658,139.770972">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%9C%AC%E7%9F%B3%E4%BA%AD">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>혼세키테이</value></Data>
@@ -11928,7 +11928,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value>¥1,000~1,999</value></Data>
     <Data name="hours"><value>휴: 일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12041,7 +12041,7 @@
     </Placemark>
     <Placemark>
       <name>텐 요코타</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아자부주반<br><b>카테고리</b> 텐푸라 · <b>등급</b> S<br><b>평점</b> 타베로그 4.08 / 구글 미표시<br><b>대표 메뉴</b> 텐푸라 코스 또는 런치 텐동 — 런치 텐동이 있으면 그쪽이 가성비<br><b>영업</b> 휴: 수<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 텐푸라 도쿄 7위 실측 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A9+%E3%82%88%E3%81%93%E3%81%9F+%EC%95%84%EC%9E%90%EB%B6%80%EC%A3%BC%EB%B0%98+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.656943,139.732714">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%A4%A9+%E3%82%88%E3%81%93%E3%81%9F">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아자부주반<br><b>카테고리</b> 텐푸라 · <b>등급</b> S<br><b>평점</b> 타베로그 4.08 / 구글 미표시<br><b>대표 메뉴</b> 텐푸라 코스 또는 런치 텐동 — 런치 텐동이 있으면 그쪽이 가성비<br><b>영업</b> 휴: 수<br><b>휴무</b> 수 휴무<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 텐푸라 도쿄 7위 실측 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A9+%E3%82%88%E3%81%93%E3%81%9F+%EC%95%84%EC%9E%90%EB%B6%80%EC%A3%BC%EB%B0%98+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.656943,139.732714">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%A4%A9+%E3%82%88%E3%81%93%E3%81%9F">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>텐 요코타</value></Data>
@@ -12056,7 +12056,7 @@
     <Data name="menu_tip"><value>런치 텐동이 있으면 그쪽이 가성비</value></Data>
     <Data name="price_range"><value>¥15,000~19,999</value></Data>
     <Data name="hours"><value>휴: 수</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>수 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12073,7 +12073,7 @@
     </Placemark>
     <Placemark>
       <name>에도마에 신사쿠</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 닌교초<br><b>카테고리</b> 텐푸라 · <b>등급</b> S<br><b>평점</b> 타베로그 4.03 / 구글 미표시<br><b>대표 메뉴</b> 텐푸라 코스 또는 런치 텐동 — 런치 텐동이 있으면 그쪽이 가성비<br><b>영업</b> 휴: 일<br><b>가격대</b> ¥40,000~49,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 텐푸라 도쿄 11위 실측 · 40,000~49,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B1%9F%E6%88%B8%E5%89%8D%E6%99%8B%E4%BD%9C+%EB%8B%8C%EA%B5%90%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.685591,139.783984">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%B1%9F%E6%88%B8%E5%89%8D%E6%99%8B%E4%BD%9C">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 닌교초<br><b>카테고리</b> 텐푸라 · <b>등급</b> S<br><b>평점</b> 타베로그 4.03 / 구글 미표시<br><b>대표 메뉴</b> 텐푸라 코스 또는 런치 텐동 — 런치 텐동이 있으면 그쪽이 가성비<br><b>영업</b> 휴: 일<br><b>휴무</b> 일 휴무<br><b>가격대</b> ¥40,000~49,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 텐푸라 도쿄 11위 실측 · 40,000~49,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B1%9F%E6%88%B8%E5%89%8D%E6%99%8B%E4%BD%9C+%EB%8B%8C%EA%B5%90%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.685591,139.783984">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%B1%9F%E6%88%B8%E5%89%8D%E6%99%8B%E4%BD%9C">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>에도마에 신사쿠</value></Data>
@@ -12088,7 +12088,7 @@
     <Data name="menu_tip"><value>런치 텐동이 있으면 그쪽이 가성비</value></Data>
     <Data name="price_range"><value>¥40,000~49,999</value></Data>
     <Data name="hours"><value>휴: 일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12137,7 +12137,7 @@
     </Placemark>
     <Placemark>
       <name>슈테이 유자와</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 바쿠로요코야마<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.96 / 구글 미표시<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 휴: 일·공휴일<br><b>가격대</b> ¥10,000~14,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 이자카야 도쿄 2위·야키토리 백명점 2026 실측 · 10,000~14,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%85%92%E4%BA%AD%E6%B9%AF%E6%BE%A4+%EB%B0%94%EC%BF%A0%EB%A1%9C%EC%9A%94%EC%BD%94%EC%95%BC%EB%A7%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.691139,139.783498">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%85%92%E4%BA%AD%E6%B9%AF%E6%BE%A4">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 바쿠로요코야마<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.96 / 구글 미표시<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 휴: 일·공휴일<br><b>휴무</b> 일 휴무 · 공휴<br><b>가격대</b> ¥10,000~14,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 이자카야 도쿄 2위·야키토리 백명점 2026 실측 · 10,000~14,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%85%92%E4%BA%AD%E6%B9%AF%E6%BE%A4+%EB%B0%94%EC%BF%A0%EB%A1%9C%EC%9A%94%EC%BD%94%EC%95%BC%EB%A7%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.691139,139.783498">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%85%92%E4%BA%AD%E6%B9%AF%E6%BE%A4">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>슈테이 유자와</value></Data>
@@ -12152,7 +12152,7 @@
     <Data name="menu_tip"><value>오토오시(자리세)·1인 1음료 여부 확인</value></Data>
     <Data name="price_range"><value>¥10,000~14,999</value></Data>
     <Data name="hours"><value>휴: 일·공휴일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무 · 공휴</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12169,7 +12169,7 @@
     </Placemark>
     <Placemark>
       <name>토다카</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 고탄다<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.79 / 구글 미표시<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 휴: 월·일<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 이자카야 EAST 백명점 2026 · 15,000~19,999엔 · 예약난이도 높음<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%A3%9F%E5%A0%82%E3%81%A8%E3%81%A0%E3%81%8B+%EA%B3%A0%ED%83%84%EB%8B%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.624875,139.724277">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%A3%9F%E5%A0%82%E3%81%A8%E3%81%A0%E3%81%8B">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 고탄다<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.79 / 구글 미표시<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 휴: 월·일<br><b>휴무</b> 일·월 휴무<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 이자카야 EAST 백명점 2026 · 15,000~19,999엔 · 예약난이도 높음<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%A3%9F%E5%A0%82%E3%81%A8%E3%81%A0%E3%81%8B+%EA%B3%A0%ED%83%84%EB%8B%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.624875,139.724277">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%A3%9F%E5%A0%82%E3%81%A8%E3%81%A0%E3%81%8B">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>토다카</value></Data>
@@ -12184,7 +12184,7 @@
     <Data name="menu_tip"><value>오토오시(자리세)·1인 1음료 여부 확인</value></Data>
     <Data name="price_range"><value>¥15,000~19,999</value></Data>
     <Data name="hours"><value>휴: 월·일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일·월 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12201,7 +12201,7 @@
     </Placemark>
     <Placemark>
       <name>라이몬</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아카사카미쓰케<br><b>카테고리</b> 야키니쿠 · <b>등급</b> S<br><b>평점</b> 타베로그 4.54 / 구글 미표시<br><b>대표 메뉴</b> 로스·칼비 소금구이 → 와규 1~2점 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 휴: 월·금·토<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 야키니쿠 도쿄 1위 실측 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E8%B5%A4%E5%9D%82+%E3%82%89%E3%81%84%E3%82%82%E3%82%93+%EC%95%84%EC%B9%B4%EC%82%AC%EC%B9%B4%EB%AF%B8%EC%93%B0%EC%BC%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.676868,139.736244">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E8%B5%A4%E5%9D%82+%E3%82%89%E3%81%84%E3%82%82%E3%82%93">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아카사카미쓰케<br><b>카테고리</b> 야키니쿠 · <b>등급</b> S<br><b>평점</b> 타베로그 4.54 / 구글 미표시<br><b>대표 메뉴</b> 로스·칼비 소금구이 → 와규 1~2점 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 휴: 월·금·토<br><b>휴무</b> 월·금·토 휴무<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Gold · 야키니쿠 도쿄 1위 실측 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E8%B5%A4%E5%9D%82+%E3%82%89%E3%81%84%E3%82%82%E3%82%93+%EC%95%84%EC%B9%B4%EC%82%AC%EC%B9%B4%EB%AF%B8%EC%93%B0%EC%BC%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.676868,139.736244">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E8%B5%A4%E5%9D%82+%E3%82%89%E3%81%84%E3%82%82%E3%82%93">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>라이몬</value></Data>
@@ -12216,7 +12216,7 @@
     <Data name="menu_tip"><value>부위는 점원 추천, 마무리 냉면·유케장</value></Data>
     <Data name="price_range"><value>¥15,000~19,999</value></Data>
     <Data name="hours"><value>휴: 월·금·토</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월·금·토 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12265,7 +12265,7 @@
     </Placemark>
     <Placemark>
       <name>긴류잔</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 시로카네타카나와<br><b>카테고리</b> 야키니쿠 · <b>등급</b> S<br><b>평점</b> 타베로그 4.32 / 구글 미표시<br><b>대표 메뉴</b> 로스·칼비 소금구이 → 와규 1~2점 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 휴: 월<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키니쿠 도쿄 6위 실측 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%82%AD%E7%84%BC+%E9%87%91%E7%AB%9C%E5%B1%B1+%EC%8B%9C%EB%A1%9C%EC%B9%B4%EB%84%A4%ED%83%80%EC%B9%B4%EB%82%98%EC%99%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.645341,139.728291">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%82%AD%E7%84%BC+%E9%87%91%E7%AB%9C%E5%B1%B1">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 시로카네타카나와<br><b>카테고리</b> 야키니쿠 · <b>등급</b> S<br><b>평점</b> 타베로그 4.32 / 구글 미표시<br><b>대표 메뉴</b> 로스·칼비 소금구이 → 와규 1~2점 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 휴: 월<br><b>휴무</b> 월 휴무<br><b>가격대</b> ¥15,000~19,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 야키니쿠 도쿄 6위 실측 · 15,000~19,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%82%AD%E7%84%BC+%E9%87%91%E7%AB%9C%E5%B1%B1+%EC%8B%9C%EB%A1%9C%EC%B9%B4%EB%84%A4%ED%83%80%EC%B9%B4%EB%82%98%EC%99%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.645341,139.728291">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%82%AD%E7%84%BC+%E9%87%91%E7%AB%9C%E5%B1%B1">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>긴류잔</value></Data>
@@ -12280,7 +12280,7 @@
     <Data name="menu_tip"><value>부위는 점원 추천, 마무리 냉면·유케장</value></Data>
     <Data name="price_range"><value>¥15,000~19,999</value></Data>
     <Data name="hours"><value>휴: 월</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12329,7 +12329,7 @@
     </Placemark>
     <Placemark>
       <name>맨치즈 버거 샥</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 시바코엔<br><b>카테고리</b> 햄버거 · <b>등급</b> S<br><b>평점</b> 타베로그 3.77 / 구글 미표시<br><b>대표 메뉴</b> 클래식 버거 + 감자 — 패티 굽기·치즈 추가는 주문할 때<br><b>영업</b> 휴: 월·화<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 햄버거 도쿄 3위 실측 · 2,000~2,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9E%E3%83%B3%E3%83%81%E3%82%BA+%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC+%E3%82%B7%E3%83%A3%E3%83%83%E3%82%AF+%EC%8B%9C%EB%B0%94%EC%BD%94%EC%97%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.651012,139.751831">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%9E%E3%83%B3%E3%83%81%E3%82%BA+%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC+%E3%82%B7%E3%83%A3%E3%83%83%E3%82%AF">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 시바코엔<br><b>카테고리</b> 햄버거 · <b>등급</b> S<br><b>평점</b> 타베로그 3.77 / 구글 미표시<br><b>대표 메뉴</b> 클래식 버거 + 감자 — 패티 굽기·치즈 추가는 주문할 때<br><b>영업</b> 휴: 월·화<br><b>휴무</b> 월·화 휴무<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 햄버거 도쿄 3위 실측 · 2,000~2,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9E%E3%83%B3%E3%83%81%E3%82%BA+%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC+%E3%82%B7%E3%83%A3%E3%83%83%E3%82%AF+%EC%8B%9C%EB%B0%94%EC%BD%94%EC%97%94+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.651012,139.751831">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%9E%E3%83%B3%E3%83%81%E3%82%BA+%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC+%E3%82%B7%E3%83%A3%E3%83%83%E3%82%AF">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>맨치즈 버거 샥</value></Data>
@@ -12344,7 +12344,7 @@
     <Data name="menu_tip"><value>패티 굽기·치즈 추가는 주문할 때</value></Data>
     <Data name="price_range"><value>¥2,000~2,999</value></Data>
     <Data name="hours"><value>휴: 월·화</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월·화 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12393,7 +12393,7 @@
     </Placemark>
     <Placemark>
       <name>잭37</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 고덴마초<br><b>카테고리</b> 햄버거 · <b>등급</b> S<br><b>평점</b> 타베로그 3.69 / 구글 미표시<br><b>대표 메뉴</b> 클래식 버거 + 감자 — 패티 굽기·치즈 추가는 주문할 때<br><b>영업</b> 휴: 화·금<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 햄버거 도쿄 8위 실측 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Jack37Burger+%EA%B3%A0%EB%8D%B4%EB%A7%88%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.692155,139.779906">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=Jack37Burger">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 고덴마초<br><b>카테고리</b> 햄버거 · <b>등급</b> S<br><b>평점</b> 타베로그 3.69 / 구글 미표시<br><b>대표 메뉴</b> 클래식 버거 + 감자 — 패티 굽기·치즈 추가는 주문할 때<br><b>영업</b> 휴: 화·금<br><b>휴무</b> 화·금 휴무<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 햄버거 도쿄 8위 실측 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Jack37Burger+%EA%B3%A0%EB%8D%B4%EB%A7%88%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.692155,139.779906">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=Jack37Burger">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>잭37</value></Data>
@@ -12408,7 +12408,7 @@
     <Data name="menu_tip"><value>패티 굽기·치즈 추가는 주문할 때</value></Data>
     <Data name="price_range"><value>¥1,000~1,999</value></Data>
     <Data name="hours"><value>휴: 화·금</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>화·금 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12457,7 +12457,7 @@
     </Placemark>
     <Placemark>
       <name>텐노야</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아자부주반<br><b>카테고리</b> 카페 · <b>등급</b> S<br><b>평점</b> 타베로그 3.85 / 구글 미표시<br><b>대표 메뉴</b> 핸드드립 커피 + 케이크·토스트 — 오전엔 모닝 세트, 오후엔 케이크 세트<br><b>영업</b> 휴: 화<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 키사텐 백명점 2026 · 타마고산도 · 예약 권장<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A9%E3%81%AE%E3%82%84+%EC%95%84%EC%9E%90%EB%B6%80%EC%A3%BC%EB%B0%98+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.653252,139.736379">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%A4%A9%E3%81%AE%E3%82%84">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 아자부주반<br><b>카테고리</b> 카페 · <b>등급</b> S<br><b>평점</b> 타베로그 3.85 / 구글 미표시<br><b>대표 메뉴</b> 핸드드립 커피 + 케이크·토스트 — 오전엔 모닝 세트, 오후엔 케이크 세트<br><b>영업</b> 휴: 화<br><b>휴무</b> 화 휴무<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 키사텐 백명점 2026 · 타마고산도 · 예약 권장<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A9%E3%81%AE%E3%82%84+%EC%95%84%EC%9E%90%EB%B6%80%EC%A3%BC%EB%B0%98+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.653252,139.736379">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%A4%A9%E3%81%AE%E3%82%84">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>텐노야</value></Data>
@@ -12472,7 +12472,7 @@
     <Data name="menu_tip"><value>오전엔 모닝 세트, 오후엔 케이크 세트</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 화</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>화 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12617,7 +12617,7 @@
     </Placemark>
     <Placemark>
       <name>PUDDING LAB Ginza</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 긴자<br><b>카테고리</b> 스위츠 · <b>등급</b> C<br><b>평점</b> 타베로그 3.35 / 구글 4.1 (160)<br><b>대표 메뉴</b> 푸딩 — 포장 가능 여부 확인<br><b>영업</b> 11:00~20:00 (이그지트멜사 휴무일 따름)<br><b>휴무</b> 일 휴무<br><b>메모</b> 푸딩 전문 — &#x27;100% 푸딩 소프트&#x27;에 푸딩 5개까지 토핑. イグジットメルサ 1F. 銀座 5-7-10<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%97%E3%83%AA%E3%83%B3%E7%A0%94%E7%A9%B6%E6%89%80+%E9%8A%80%E5%BA%A7%E5%BA%97+%EA%B8%B4%EC%9E%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.670696,139.763932">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%97%E3%83%AA%E3%83%B3%E7%A0%94%E7%A9%B6%E6%89%80+%E9%8A%80%E5%BA%A7%E5%BA%97">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 긴자<br><b>카테고리</b> 스위츠 · <b>등급</b> C<br><b>평점</b> 타베로그 3.35 / 구글 4.1 (160)<br><b>대표 메뉴</b> 푸딩 — 포장 가능 여부 확인<br><b>영업</b> 11:00~20:00 (이그지트멜사 휴무일 따름)<br><b>메모</b> 푸딩 전문 — &#x27;100% 푸딩 소프트&#x27;에 푸딩 5개까지 토핑. イグジットメルサ 1F. 銀座 5-7-10<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%97%E3%83%AA%E3%83%B3%E7%A0%94%E7%A9%B6%E6%89%80+%E9%8A%80%E5%BA%A7%E5%BA%97+%EA%B8%B4%EC%9E%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.670696,139.763932">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%97%E3%83%AA%E3%83%B3%E7%A0%94%E7%A9%B6%E6%89%80+%E9%8A%80%E5%BA%A7%E5%BA%97">타베로그 검색</a>]]></description>
       <styleUrl>#tierC</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>PUDDING LAB Ginza</value></Data>
@@ -12632,7 +12632,7 @@
     <Data name="menu_tip"><value>포장 가능 여부 확인</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>11:00~20:00 (이그지트멜사 휴무일 따름)</value></Data>
-    <Data name="closed_days"><value>일 휴무</value></Data>
+    <Data name="closed_days"><value></value></Data>
     <Data name="tag"><value></value></Data>
     <Data name="hyakumeiten"><value></value></Data>
     <Data name="payment"><value></value></Data>
@@ -12809,7 +12809,7 @@
     </Placemark>
     <Placemark>
       <name>노도구로 전문 긴자 나카마타</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 히가시긴자<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.66 / 구글 4.8 (809)<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 17:00~23:00 (토 ~22:00 · 일 휴무)<br><b>휴무</b> 일·토 휴무<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 居酒屋 EAST 百名店 2026 — 銀座 4-10-12 銀座サマリヤビル B1F. 400마리 이상 노도구로 — 소금구이·샤부샤부·노도구로 솥밥. &#x27;극(極)&#x27; 코스 인기, 예약 권장<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%AE%E3%81%A9%E3%81%90%E3%82%8D%E5%B0%82%E9%96%80+%E9%8A%80%E5%BA%A7+%E4%B8%AD%E4%BF%A3+%ED%9E%88%EA%B0%80%EC%8B%9C%EA%B8%B4%EC%9E%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.670172,139.766968">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%AE%E3%81%A9%E3%81%90%E3%82%8D%E5%B0%82%E9%96%80+%E9%8A%80%E5%BA%A7+%E4%B8%AD%E4%BF%A3">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 히가시긴자<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.66 / 구글 4.8 (809)<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 17:00~23:00 (토 ~22:00 · 일 휴무)<br><b>휴무</b> 일 휴무<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 居酒屋 EAST 百名店 2026 — 銀座 4-10-12 銀座サマリヤビル B1F. 400마리 이상 노도구로 — 소금구이·샤부샤부·노도구로 솥밥. &#x27;극(極)&#x27; 코스 인기, 예약 권장<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%AE%E3%81%A9%E3%81%90%E3%82%8D%E5%B0%82%E9%96%80+%E9%8A%80%E5%BA%A7+%E4%B8%AD%E4%BF%A3+%ED%9E%88%EA%B0%80%EC%8B%9C%EA%B8%B4%EC%9E%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.670172,139.766968">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%AE%E3%81%A9%E3%81%90%E3%82%8D%E5%B0%82%E9%96%80+%E9%8A%80%E5%BA%A7+%E4%B8%AD%E4%BF%A3">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>노도구로 전문 긴자 나카마타</value></Data>
@@ -12824,7 +12824,7 @@
     <Data name="menu_tip"><value>오토오시(자리세)·1인 1음료 여부 확인</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>17:00~23:00 (토 ~22:00 · 일 휴무)</value></Data>
-    <Data name="closed_days"><value>일·토 휴무</value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12841,7 +12841,7 @@
     </Placemark>
     <Placemark>
       <name>토사 묘진</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 신니혼바시<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.63 / 구글 4.5 (223)<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 11:30~14:00 / 17:00~23:00 (토 15:00~22:00 · 일 휴무)<br><b>휴무</b> 일·토 휴무<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 居酒屋 EAST 百名店 2026 — 鍛冶町 1-9-19 GEMS新日本橋 1F · 신니혼바시역 직결. 명물 와라야키 가쓰오 소금다타키를 토사 지자케와<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%9F%E4%BD%90%E3%81%BF%E3%82%87%E3%81%86%E3%81%98%E3%82%93+%EC%8B%A0%EB%8B%88%ED%98%BC%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.690485,139.772579">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%9C%9F%E4%BD%90%E3%81%BF%E3%82%87%E3%81%86%E3%81%98%E3%82%93">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 신니혼바시<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.63 / 구글 4.5 (223)<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 11:30~14:00 / 17:00~23:00 (토 15:00~22:00 · 일 휴무)<br><b>휴무</b> 일 휴무<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 居酒屋 EAST 百名店 2026 — 鍛冶町 1-9-19 GEMS新日本橋 1F · 신니혼바시역 직결. 명물 와라야키 가쓰오 소금다타키를 토사 지자케와<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%9F%E4%BD%90%E3%81%BF%E3%82%87%E3%81%86%E3%81%98%E3%82%93+%EC%8B%A0%EB%8B%88%ED%98%BC%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.690485,139.772579">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E5%9C%9F%E4%BD%90%E3%81%BF%E3%82%87%E3%81%86%E3%81%98%E3%82%93">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>토사 묘진</value></Data>
@@ -12856,7 +12856,7 @@
     <Data name="menu_tip"><value>오토오시(자리세)·1인 1음료 여부 확인</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>11:30~14:00 / 17:00~23:00 (토 15:00~22:00 · 일 휴무)</value></Data>
-    <Data name="closed_days"><value>일·토 휴무</value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -12905,7 +12905,7 @@
     </Placemark>
     <Placemark>
       <name>쿠로부타 돈카츠 호리이치</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 신바시<br><b>카테고리</b> 돈카츠 · <b>등급</b> S<br><b>평점</b> 타베로그 3.74 / 구글 4.7 (301)<br><b>대표 메뉴</b> 로스카츠 정식 — 히레보다 로스, 소스·소금 반씩 — 밥 리필 확인<br><b>영업</b> 11:10~15:00 (목·토 디너 18:00~20:30 · 월·화 휴무)<br><b>휴무</b> 월·화·목·토 휴무<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> とんかつ 百名店 2026 — 新橋 3-8-5 地下1階. 구로부타 돈카츠 · 2,000~2,999엔 · 토·일·목·금은 저녁 영업 있음<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%BB%92%E8%B1%9A%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4+%E3%81%BB%E3%82%8A%E5%A3%B1+%EC%8B%A0%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.665361,139.755625">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%BB%92%E8%B1%9A%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4+%E3%81%BB%E3%82%8A%E5%A3%B1">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 신바시<br><b>카테고리</b> 돈카츠 · <b>등급</b> S<br><b>평점</b> 타베로그 3.74 / 구글 4.7 (301)<br><b>대표 메뉴</b> 로스카츠 정식 — 히레보다 로스, 소스·소금 반씩 — 밥 리필 확인<br><b>영업</b> 11:10~15:00 (목·토 디너 18:00~20:30 · 월·화 휴무)<br><b>휴무</b> 월·화 휴무<br><b>가격대</b> ¥2,000~2,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> とんかつ 百名店 2026 — 新橋 3-8-5 地下1階. 구로부타 돈카츠 · 2,000~2,999엔 · 토·일·목·금은 저녁 영업 있음<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%BB%92%E8%B1%9A%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4+%E3%81%BB%E3%82%8A%E5%A3%B1+%EC%8B%A0%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.665361,139.755625">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%BB%92%E8%B1%9A%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4+%E3%81%BB%E3%82%8A%E5%A3%B1">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>쿠로부타 돈카츠 호리이치</value></Data>
@@ -12920,7 +12920,7 @@
     <Data name="menu_tip"><value>히레보다 로스, 소스·소금 반씩 — 밥 리필 확인</value></Data>
     <Data name="price_range"><value>¥2,000~2,999</value></Data>
     <Data name="hours"><value>11:10~15:00 (목·토 디너 18:00~20:30 · 월·화 휴무)</value></Data>
-    <Data name="closed_days"><value>월·화·목·토 휴무</value></Data>
+    <Data name="closed_days"><value>월·화 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -13705,7 +13705,7 @@
     </Placemark>
     <Placemark>
       <name>카네마스</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 가치도키<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.75 / 구글 4.4 (302)<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 13:00~19:00 (토 09:30~14:00; 수·일 휴무)<br><b>휴무</b> 일·수·토 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 立ち飲み 百名店 2025 — 中央区勝どき１丁目８−１ 勝どきビュータワー 1F. 가치도키 3.75 — 리뷰 856·저장 8.4만. 勝どき 뷰타워 1F 鮮魚 스탠드바, 수·일 휴무<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8B%E3%81%AD%E3%81%BE%E3%81%99+%EA%B0%80%EC%B9%98%EB%8F%84%ED%82%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.660005,139.776777">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%8B%E3%81%AD%E3%81%BE%E3%81%99">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 가치도키<br><b>카테고리</b> 이자카야 · <b>등급</b> S<br><b>평점</b> 타베로그 3.75 / 구글 4.4 (302)<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 13:00~19:00 (토 09:30~14:00; 수·일 휴무)<br><b>휴무</b> 일·수 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 立ち飲み 百名店 2025 — 中央区勝どき１丁目８−１ 勝どきビュータワー 1F. 가치도키 3.75 — 리뷰 856·저장 8.4만. 勝どき 뷰타워 1F 鮮魚 스탠드바, 수·일 휴무<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8B%E3%81%AD%E3%81%BE%E3%81%99+%EA%B0%80%EC%B9%98%EB%8F%84%ED%82%A4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.660005,139.776777">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%8B%E3%81%AD%E3%81%BE%E3%81%99">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>카네마스</value></Data>
@@ -13720,7 +13720,7 @@
     <Data name="menu_tip"><value>오토오시(자리세)·1인 1음료 여부 확인</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>13:00~19:00 (토 09:30~14:00; 수·일 휴무)</value></Data>
-    <Data name="closed_days"><value>일·수·토 휴무</value></Data>
+    <Data name="closed_days"><value>일·수 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -13737,7 +13737,7 @@
     </Placemark>
     <Placemark>
       <name>타카가키노 스시</name>
-      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 스이텐구마에<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 3.73 / 구글 4.4 (136)<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 18:00~22:30 (화·수·금·토 런치 12:00~13:30; 일 휴무)<br><b>휴무</b> 일·화·수·금·토 휴무<br><b>가격대</b> ¥30,000~39,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 寿司 TOKYO 百名店 2025 — 中央区日本橋蛎殻町１丁目３０−２. 스이텐구마에 3.73 — 리뷰 267·저장 2만. 예산 30,000~39,999엔·런치 15,000~19,999엔, 일 휴무<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AB%98%E6%9F%BF%E3%81%AE%E9%AE%A8+%EC%8A%A4%EC%9D%B4%ED%85%90%EA%B5%AC%EB%A7%88%EC%97%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.682758,139.783988">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AB%98%E6%9F%BF%E3%81%AE%E9%AE%A8">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 스이텐구마에<br><b>카테고리</b> 스시 · <b>등급</b> S<br><b>평점</b> 타베로그 3.73 / 구글 4.4 (136)<br><b>대표 메뉴</b> 오마카세 니기리 (런치 코스) — 점심 코스가 저녁보다 합리적 — 예약 여부 먼저<br><b>영업</b> 18:00~22:30 (화·수·금·토 런치 12:00~13:30; 일 휴무)<br><b>휴무</b> 일 휴무<br><b>가격대</b> ¥30,000~39,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> 寿司 TOKYO 百名店 2025 — 中央区日本橋蛎殻町１丁目３０−２. 스이텐구마에 3.73 — 리뷰 267·저장 2만. 예산 30,000~39,999엔·런치 15,000~19,999엔, 일 휴무<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AB%98%E6%9F%BF%E3%81%AE%E9%AE%A8+%EC%8A%A4%EC%9D%B4%ED%85%90%EA%B5%AC%EB%A7%88%EC%97%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.682758,139.783988">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E9%AB%98%E6%9F%BF%E3%81%AE%E9%AE%A8">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>타카가키노 스시</value></Data>
@@ -13752,7 +13752,7 @@
     <Data name="menu_tip"><value>점심 코스가 저녁보다 합리적 — 예약 여부 먼저</value></Data>
     <Data name="price_range"><value>¥30,000~39,999</value></Data>
     <Data name="hours"><value>18:00~22:30 (화·수·금·토 런치 12:00~13:30; 일 휴무)</value></Data>
-    <Data name="closed_days"><value>일·화·수·금·토 휴무</value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -15853,7 +15853,7 @@
     </Placemark>
     <Placemark>
       <name>하스</name>
-      <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 모리시타<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.87 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 14위 실측 · 수타면 · 森下역 4분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%89%8B%E6%89%93%E3%81%A1+%E8%93%AE+%EB%AA%A8%EB%A6%AC%EC%8B%9C%ED%83%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.691454,139.795908">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%89%8B%E6%89%93%E3%81%A1+%E8%93%AE">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 모리시타<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>평점</b> 타베로그 3.87 / 구글 미표시<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> 휴: 월<br><b>휴무</b> 월 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 라멘 도쿄 14위 실측 · 수타면 · 森下역 4분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%89%8B%E6%89%93%E3%81%A1+%E8%93%AE+%EB%AA%A8%EB%A6%AC%EC%8B%9C%ED%83%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.691454,139.795908">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%89%8B%E6%89%93%E3%81%A1+%E8%93%AE">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>하스</value></Data>
@@ -15868,7 +15868,7 @@
     <Data name="menu_tip"><value>첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 월</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -15917,7 +15917,7 @@
     </Placemark>
     <Placemark>
       <name>츠키토카메</name>
-      <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 모리시타<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.85 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 목·금<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 5위 실측 · 인도카레 정식 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%88%E3%81%A8%E4%BA%80+%EB%AA%A8%EB%A6%AC%EC%8B%9C%ED%83%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.687683,139.795696">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%9C%88%E3%81%A8%E4%BA%80">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 모리시타<br><b>카테고리</b> 카레 · <b>등급</b> S<br><b>평점</b> 타베로그 3.85 / 구글 미표시<br><b>대표 메뉴</b> 비프 카레 라이스 — 매운맛·토핑(카츠·가지)은 주문할 때<br><b>영업</b> 휴: 목·금<br><b>휴무</b> 목·금 휴무<br><b>가격대</b> ¥1,000~1,999<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 카레 도쿄 5위 실측 · 인도카레 정식 · 1,000~1,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%88%E3%81%A8%E4%BA%80+%EB%AA%A8%EB%A6%AC%EC%8B%9C%ED%83%80+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.687683,139.795696">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%9C%88%E3%81%A8%E4%BA%80">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>츠키토카메</value></Data>
@@ -15932,7 +15932,7 @@
     <Data name="menu_tip"><value>매운맛·토핑(카츠·가지)은 주문할 때</value></Data>
     <Data name="price_range"><value>¥1,000~1,999</value></Data>
     <Data name="hours"><value>휴: 목·금</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>목·금 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -15949,7 +15949,7 @@
     </Placemark>
     <Placemark>
       <name>미카와 제잔쿄</name>
-      <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 몬젠나카초<br><b>카테고리</b> 텐푸라 · <b>등급</b> S<br><b>평점</b> 타베로그 4.09 / 구글 미표시<br><b>대표 메뉴</b> 텐푸라 코스 또는 런치 텐동 — 런치 텐동이 있으면 그쪽이 가성비<br><b>영업</b> 휴: 수<br><b>가격대</b> ¥20,000~29,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 텐푸라 도쿄 6위 실측 · 20,000~29,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%BF%E3%81%8B%E3%82%8F+%E6%98%AF%E5%B1%B1%E5%B1%85+%EB%AA%AC%EC%A0%A0%EB%82%98%EC%B9%B4%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.675456,139.793071">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%BF%E3%81%8B%E3%82%8F+%E6%98%AF%E5%B1%B1%E5%B1%85">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 몬젠나카초<br><b>카테고리</b> 텐푸라 · <b>등급</b> S<br><b>평점</b> 타베로그 4.09 / 구글 미표시<br><b>대표 메뉴</b> 텐푸라 코스 또는 런치 텐동 — 런치 텐동이 있으면 그쪽이 가성비<br><b>영업</b> 휴: 수<br><b>휴무</b> 수 휴무<br><b>가격대</b> ¥20,000~29,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Bronze · 텐푸라 도쿄 6위 실측 · 20,000~29,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%BF%E3%81%8B%E3%82%8F+%E6%98%AF%E5%B1%B1%E5%B1%85+%EB%AA%AC%EC%A0%A0%EB%82%98%EC%B9%B4%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.675456,139.793071">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%BF%E3%81%8B%E3%82%8F+%E6%98%AF%E5%B1%B1%E5%B1%85">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>미카와 제잔쿄</value></Data>
@@ -15964,7 +15964,7 @@
     <Data name="menu_tip"><value>런치 텐동이 있으면 그쪽이 가성비</value></Data>
     <Data name="price_range"><value>¥20,000~29,999</value></Data>
     <Data name="hours"><value>휴: 수</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>수 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -15981,7 +15981,7 @@
     </Placemark>
     <Placemark>
       <name>고이즈미</name>
-      <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 게이세이타테이시<br><b>카테고리</b> 야키니쿠 · <b>등급</b> S<br><b>평점</b> 타베로그 4.37 / 구글 미표시<br><b>대표 메뉴</b> 로스·칼비 소금구이 → 와규 1~2점 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 휴: 일<br><b>가격대</b> ¥6,000~7,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Silver · 야키니쿠 도쿄 2위 실측 · 6,000~7,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E8%82%89%E5%B9%B8%E6%B3%89+%EA%B2%8C%EC%9D%B4%EC%84%B8%EC%9D%B4%ED%83%80%ED%85%8C%EC%9D%B4%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.738090,139.848829">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%84%BC%E8%82%89%E5%B9%B8%E6%B3%89">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 게이세이타테이시<br><b>카테고리</b> 야키니쿠 · <b>등급</b> S<br><b>평점</b> 타베로그 4.37 / 구글 미표시<br><b>대표 메뉴</b> 로스·칼비 소금구이 → 와규 1~2점 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 휴: 일<br><b>휴무</b> 일 휴무<br><b>가격대</b> ¥6,000~7,999<br><b>태그</b> 📞 예약필수<br><b>百名店</b> 수록<br><b>메모</b> Award 2026 Silver · 야키니쿠 도쿄 2위 실측 · 6,000~7,999엔<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E8%82%89%E5%B9%B8%E6%B3%89+%EA%B2%8C%EC%9D%B4%EC%84%B8%EC%9D%B4%ED%83%80%ED%85%8C%EC%9D%B4%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.738090,139.848829">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%84%BC%E8%82%89%E5%B9%B8%E6%B3%89">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>고이즈미</value></Data>
@@ -15996,7 +15996,7 @@
     <Data name="menu_tip"><value>부위는 점원 추천, 마무리 냉면·유케장</value></Data>
     <Data name="price_range"><value>¥6,000~7,999</value></Data>
     <Data name="hours"><value>휴: 일</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>일 휴무</value></Data>
     <Data name="tag"><value>📞 예약필수</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>
@@ -16077,7 +16077,7 @@
     </Placemark>
     <Placemark>
       <name>셰이크트리</name>
-      <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 긴시초<br><b>카테고리</b> 햄버거 · <b>등급</b> S<br><b>평점</b> 타베로그 3.70 / 구글 미표시<br><b>대표 메뉴</b> 클래식 버거 + 감자 — 패티 굽기·치즈 추가는 주문할 때<br><b>영업</b> 휴: 월<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 햄버거 도쿄 6위 실측 · 錦糸町역 10분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%83%84%E3%83%AA%E3%83%BC+%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%EF%BC%86%E3%83%90%E3%83%BC+%EA%B8%B4%EC%8B%9C%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.697206,139.805110">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%83%84%E3%83%AA%E3%83%BC+%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%EF%BC%86%E3%83%90%E3%83%BC">타베로그 검색</a>]]></description>
+      <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 긴시초<br><b>카테고리</b> 햄버거 · <b>등급</b> S<br><b>평점</b> 타베로그 3.70 / 구글 미표시<br><b>대표 메뉴</b> 클래식 버거 + 감자 — 패티 굽기·치즈 추가는 주문할 때<br><b>영업</b> 휴: 월<br><b>휴무</b> 월 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>百名店</b> 수록<br><b>메모</b> 햄버거 도쿄 6위 실측 · 錦糸町역 10분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%83%84%E3%83%AA%E3%83%BC+%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%EF%BC%86%E3%83%90%E3%83%BC+%EA%B8%B4%EC%8B%9C%EC%B4%88+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.697206,139.805110">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%83%84%E3%83%AA%E3%83%BC+%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%EF%BC%86%E3%83%90%E3%83%BC">타베로그 검색</a>]]></description>
       <styleUrl>#tierS</styleUrl>
       <ExtendedData>
     <Data name="name_ko"><value>셰이크트리</value></Data>
@@ -16092,7 +16092,7 @@
     <Data name="menu_tip"><value>패티 굽기·치즈 추가는 주문할 때</value></Data>
     <Data name="price_range"><value></value></Data>
     <Data name="hours"><value>휴: 월</value></Data>
-    <Data name="closed_days"><value></value></Data>
+    <Data name="closed_days"><value>월 휴무</value></Data>
     <Data name="tag"><value>🔥 로컬·백명점</value></Data>
     <Data name="hyakumeiten"><value>1</value></Data>
     <Data name="payment"><value></value></Data>

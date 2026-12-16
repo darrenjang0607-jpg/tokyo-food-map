@@ -424,19 +424,37 @@ const WD=['일','월','화','수','목','금','토'];
 function closedInfo(h){
   const out={days:[],hol:false,txt:''};
   if(!h||h==='—') return out;
-  const segs=[];
-  const pr=/[（(]([^)）]*)[)）]/g; let m;
-  while((m=pr.exec(h))){ if(m[1].indexOf('휴무')>=0) segs.push(m[1]); }
-  const outside=h.replace(/[（(][^)）]*[)）]/g,'');
-  if(outside.indexOf('휴무')>=0) segs.push(outside);
-  const days=[];
-  segs.forEach(s=>{
-    if(s.indexOf('공휴')>=0||s.indexOf('축')>=0) out.hol=true;
-    for(let i=0;i<WD.length;i++){ if(s.indexOf(WD[i])>=0 && days.indexOf(i)<0) days.push(i); }
-  });
-  days.sort((a,b)=>a-b);
+  const days=[]; let m;
+  const add=function(c){ const i=WD.indexOf(c); if(i>=0&&days.indexOf(i)<0) days.push(i); };
+  const rng=function(s){
+    const re=/([일월화수목금토])\s*[~〜]\s*([일월화수목금토])/g; let r;
+    while((r=re.exec(s))){
+      const a=WD.indexOf(r[1]), b=WD.indexOf(r[2]);
+      if(a<0||b<0) continue;
+      if(a<=b){ for(let i=a;i<=b;i++) add(WD[i]); }
+      else { for(let i=a;i<7;i++) add(WD[i]); for(let i=0;i<=b;i++) add(WD[i]); }
+    }
+  };
+  const re2=/휴무/g;
+  while((m=re2.exec(h))){
+    const before=h.slice(Math.max(0,m.index-24),m.index);
+    if(before.indexOf('첫')>=0) continue;
+    if(/공휴|축/.test(before.slice(-8))) out.hol=true;
+    const sm=before.match(/[일월화수목금토·,、\s~및와과공휴축]*$/);
+    const suf=sm?sm[0]:'';
+    rng(suf);
+    for(let i=0;i<suf.length;i++) add(suf[i]);
+  }
+  const hm=h.match(/휴\s*[:：]\s*([^()（）\/;；,，]+)/);
+  if(hm && !/[0-9]/.test(hm[1])){
+    const cap=hm[1];
+    if(/공휴|축/.test(cap)) out.hol=true;
+    rng(cap);
+    for(let i=0;i<cap.length;i++) add(cap[i]);
+  }
+  days.sort(function(a,b){ return a-b; });
   out.days=days;
-  if(days.length) out.txt=days.map(d=>WD[d]).join('·')+' 휴무';
+  if(days.length) out.txt=days.map(function(d){ return WD[d]; }).join('·')+' 휴무';
   else if(out.hol) out.txt='공휴일 휴무';
   if(days.length&&out.hol) out.txt+=' · 공휴';
   return out;
