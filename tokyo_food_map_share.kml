@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
-  <name>도쿄 미식 지도 · 공유판 539곳 (2026-12-16)</name>
-  <description><![CDATA[도쿄 맛집 539곳 — 타베로그 百名店·Award와 구글맵 실측 2026-12-16. 539곳 모두 좌표 핀 포함. 권역별 6개 폴더, 등급별 색상(S 빨강·A 노랑·B 회색·C 파랑·비음식 초록). 등급(S/A/B/C)·구글 평점·영업시간·정기휴무·대표 메뉴·구글맵 검색/길찾기 링크 포함. 개별 타베로그 평점·리뷰수는 수록하지 않습니다. 영업시간은 조회 시점 값이므로 방문 전 재확인하세요.]]></description>
+  <name>도쿄 미식 지도 · 공유판 540곳 (2026-12-16)</name>
+  <description><![CDATA[도쿄 맛집 540곳 — 타베로그 百名店·Award와 구글맵 실측 2026-12-16. 540곳 모두 좌표 핀 포함. 권역별 6개 폴더, 등급별 색상(S 빨강·A 노랑·B 회색·C 파랑·비음식 초록). 등급(S/A/B/C)·구글 평점·영업시간·정기휴무·대표 메뉴·구글맵 검색/길찾기 링크 포함. 개별 타베로그 평점·리뷰수는 수록하지 않습니다. 영업시간은 조회 시점 값이므로 방문 전 재확인하세요.]]></description>
   <LookAt><longitude>139.7671</longitude><latitude>35.6812</latitude><range>30000</range><tilt>0</tilt><heading>0</heading></LookAt>
   <Style id="tierS">
     <IconStyle><color>ff1e40ff</color><scale>0.9</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon></IconStyle>
@@ -26,7 +26,7 @@
   </Style>
   <Folder>
     <name>니시신주쿠 (32곳)</name>
-    <description><![CDATA[니시신주쿠 권역 32곳 — 도쿄 미식 지도 공유판 539곳]]></description>
+    <description><![CDATA[니시신주쿠 권역 32곳 — 도쿄 미식 지도 공유판 540곳]]></description>
     <Placemark>
       <name>신주쿠 중앙공원</name>
       <description><![CDATA[<b>권역</b> 니시신주쿠 · 니시신주쿠<br><b>카테고리</b> 산책 · <b>등급</b> 비음식<br><b>구글 평점</b> 4.2 (9,502)<br><b>대표 메뉴</b> 산책 코스 — 주말엔 오전이 한산<br><b>영업</b> 24시간<br><b>메모</b> 공식 러닝 코스 A 1,100m(신호 없음)·B 900m(계단 포함)·C 180m. 도청 서쪽 블록. · 西新宿2-11 · 도보 14분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%AE%BF%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92+%EB%8B%88%EC%8B%9C%EC%8B%A0%EC%A3%BC%EC%BF%A0+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.689301,139.689898">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%96%B0%E5%AE%BF%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92">타베로그 검색</a>]]></description>
@@ -1022,7 +1022,7 @@
   </Folder>
   <Folder>
     <name>신주쿠 (97곳)</name>
-    <description><![CDATA[신주쿠 권역 97곳 — 도쿄 미식 지도 공유판 539곳]]></description>
+    <description><![CDATA[신주쿠 권역 97곳 — 도쿄 미식 지도 공유판 540곳]]></description>
     <Placemark>
       <name>우동 신</name>
       <description><![CDATA[<b>권역</b> 신주쿠 · 요요기(신주쿠 남)<br><b>카테고리</b> 우동 · <b>등급</b> S<br><b>구글 평점</b> 3.9 (5,408)<br><b>대표 메뉴</b> 자루우동 — 차가운 면(ひやひや)도 한 번<br><b>영업</b> 11:00~22:00 연중무휴<br><b>태그</b> ⚠️ 관광객 핫플·웨이팅<br><b>百名店</b> 수록<br><b>메모</b> 자루우동. 구글 리뷰 5,400건 = 웨이팅 각오<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%86%E3%81%A9%E3%82%93+%E6%85%8E+%EC%9A%94%EC%9A%94%EA%B8%B0%28%EC%8B%A0%EC%A3%BC%EC%BF%A0+%EB%82%A8%29+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.686489,139.697001">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%81%86%E3%81%A9%E3%82%93+%E6%85%8E">타베로그 검색</a>]]></description>
@@ -4033,7 +4033,7 @@
   </Folder>
   <Folder>
     <name>시부야·서부 (128곳)</name>
-    <description><![CDATA[시부야·서부 권역 128곳 — 도쿄 미식 지도 공유판 539곳]]></description>
+    <description><![CDATA[시부야·서부 권역 128곳 — 도쿄 미식 지도 공유판 540곳]]></description>
     <Placemark>
       <name>친타라</name>
       <description><![CDATA[<b>권역</b> 시부야·서부 · 도겐자카<br><b>카테고리</b> 이자카야 · <b>등급</b> B<br><b>구글 평점</b> 4.3 (255)<br><b>대표 메뉴</b> 니코미·사시미 2~3접시 + 생맥주 — 오토오시(자리세)·1인 1음료 여부 확인<br><b>영업</b> 18:00~24:00 (금·토 02:00)<br><b>메모</b> 일본주 20종 글라스. 5명 이상 단체 거절. 도겐자카 안쪽이라 관광객 적음<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E9%85%92%E3%81%A8%E3%82%B5%E3%82%AB%E3%83%8A+%E3%81%A1%E3%82%93%E3%81%9F%E3%82%89+%EB%8F%84%EA%B2%90%EC%9E%90%EC%B9%B4+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.659092,139.696296">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E6%97%A5%E6%9C%AC%E9%85%92%E3%81%A8%E3%82%B5%E3%82%AB%E3%83%8A+%E3%81%A1%E3%82%93%E3%81%9F%E3%82%89">타베로그 검색</a>]]></description>
@@ -8004,8 +8004,8 @@
     </Placemark>
   </Folder>
   <Folder>
-    <name>긴자·도쿄역 (175곳)</name>
-    <description><![CDATA[긴자·도쿄역 권역 175곳 — 도쿄 미식 지도 공유판 539곳]]></description>
+    <name>긴자·도쿄역 (176곳)</name>
+    <description><![CDATA[긴자·도쿄역 권역 176곳 — 도쿄 미식 지도 공유판 540곳]]></description>
     <Placemark>
       <name>오레노 야키니쿠 긴자9</name>
       <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 신바시<br><b>카테고리</b> 야키니쿠 · <b>등급</b> C<br><b>구글 평점</b> 4.0 (2,394)<br><b>대표 메뉴</b> 와규 — 부위는 점원 추천, 마무리 냉면·유케장<br><b>영업</b> 11:30~15:00 / 17:00~23:00<br><b>메모</b> 와규를 양으로 승부. 연중무휴<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BF%BA%E3%81%AE%E7%84%BC%E8%82%89+%E9%8A%80%E5%BA%A79%E4%B8%81%E7%9B%AE+%EC%8B%A0%EB%B0%94%EC%8B%9C+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.667714,139.759866">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E4%BF%BA%E3%81%AE%E7%84%BC%E8%82%89+%E9%8A%80%E5%BA%A79%E4%B8%81%E7%9B%AE">타베로그 검색</a>]]></description>
@@ -13431,10 +13431,41 @@
         <coordinates>139.7206332,35.6247746,0</coordinates>
       </Point>
     </Placemark>
+    <Placemark>
+      <name>더 도쿄 에디션 토라노몬 31F 로비 바</name>
+      <description><![CDATA[<b>권역</b> 긴자·도쿄역 · 도라노몬<br><b>카테고리</b> 바 · <b>등급</b> C<br><b>구글 평점</b> 4.0 (217)<br><b>대표 메뉴</b> 믹솔로지 칵테일 · 애프터눈티 — 예약 권장 · 전화 03-5422-1630<br><b>영업</b> 12:00~23:00 (금·토 23:30)<br><b>메모</b> 31층 로비 바 — 도쿄타워·도쿄만이 정면으로 들어오는 통창. 이안 슈레이거 '空中のジャングル' 컨셉을 쿠마 겐고가 설계. 애프터눈티 12:00~17:00 · 매주 수요일 20:00 DJ. 예약 권장 03-5422-1630 · 虎ノ門4-1-1 神谷町トラストタワー 31F · 神谷町역 직결<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%AD%E3%83%93%E3%83%BC%20%E3%83%90%E3%83%BC%20%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3%E8%99%8E%E3%83%8E%E9%96%80%20%EB%8F%84%EB%9D%BC%EB%85%B8%EB%AA%AC%20Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.665363,139.745135">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E3%83%AD%E3%83%93%E3%83%BC%20%E3%83%90%E3%83%BC%20%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3%E8%99%8E%E3%83%8E%E9%96%80">타베로그 검색</a>]]></description>
+      <styleUrl>#tierC</styleUrl>
+      <ExtendedData>
+    <Data name="name_ko"><value>더 도쿄 에디션 토라노몬 31F 로비 바</value></Data>
+    <Data name="name_ja"><value>ロビー バー 東京エディション虎ノ門</value></Data>
+    <Data name="region"><value>긴자·도쿄역</value></Data>
+    <Data name="area"><value>도라노몬</value></Data>
+    <Data name="category"><value>바</value></Data>
+    <Data name="tier"><value>C</value></Data>
+    <Data name="rating_google"><value>4.0 (217)</value></Data>
+    <Data name="representative_menu"><value>믹솔로지 칵테일 · 애프터눈티</value></Data>
+    <Data name="menu_tip"><value>예약 권장 · 전화 03-5422-1630</value></Data>
+    <Data name="price_range"><value></value></Data>
+    <Data name="hours"><value>12:00~23:00 (금·토 23:30)</value></Data>
+    <Data name="closed_days"><value></value></Data>
+    <Data name="tag"><value></value></Data>
+    <Data name="hyakumeiten"><value></value></Data>
+    <Data name="payment"><value></value></Data>
+    <Data name="note"><value>31층 로비 바 — 도쿄타워·도쿄만이 정면으로 들어오는 통창. 이안 슈레이거 '空中のジャングル' 컨셉을 쿠마 겐고가 설계. 애프터눈티 12:00~17:00 · 매주 수요일 20:00 DJ. 예약 권장 03-5422-1630 · 虎ノ門4-1-1 神谷町トラストタワー 31F · 神谷町역 직결</value></Data>
+    <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=%E3%83%AD%E3%83%93%E3%83%BC%20%E3%83%90%E3%83%BC%20%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3%E8%99%8E%E3%83%8E%E9%96%80%20%EB%8F%84%EB%9D%BC%EB%85%B8%EB%AA%AC%20Tokyo</value></Data>
+    <Data name="google_maps_directions_url"><value>https://www.google.com/maps/dir/?api=1&amp;destination=35.665363,139.745135</value></Data>
+    <Data name="tabelog_url"><value>https://tabelog.com/rstLst/?sw=%E3%83%AD%E3%83%93%E3%83%BC%20%E3%83%90%E3%83%BC%20%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3%E8%99%8E%E3%83%8E%E9%96%80</value></Data>
+    <Data name="latitude"><value>35.6653627</value></Data>
+    <Data name="longitude"><value>139.7451346</value></Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>139.7451346,35.6653627,0</coordinates>
+      </Point>
+    </Placemark>
   </Folder>
   <Folder>
     <name>아사쿠사·우에노 (87곳)</name>
-    <description><![CDATA[아사쿠사·우에노 권역 87곳 — 도쿄 미식 지도 공유판 539곳]]></description>
+    <description><![CDATA[아사쿠사·우에노 권역 87곳 — 도쿄 미식 지도 공유판 540곳]]></description>
     <Placemark>
       <name>규카츠 모토무라 아키하바라</name>
       <description><![CDATA[<b>권역</b> 아사쿠사·우에노 · 아키하바라<br><b>카테고리</b> 돈카츠 · <b>등급</b> C<br><b>구글 평점</b> 4.8 (10,638)<br><b>대표 메뉴</b> 로스카츠 정식 — 히레보다 로스, 소스·소금 반씩 — 밥 리필 확인<br><b>영업</b> 11:00~23:00<br><b>태그</b> ⚠️ 관광객 핫플·웨이팅<br><b>메모</b> 관광객 식당의 표본. 회전 좋고 실패 없음<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%89%9B%E3%81%8B%E3%81%A4%E3%82%82%E3%81%A8%E6%9D%91+%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97+%EC%95%84%ED%82%A4%ED%95%98%EB%B0%94%EB%9D%BC+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.697725,139.771618">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E7%89%9B%E3%81%8B%E3%81%A4%E3%82%82%E3%81%A8%E6%9D%91+%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97">타베로그 검색</a>]]></description>
@@ -16135,7 +16166,7 @@
   </Folder>
   <Folder>
     <name>근교 (20곳)</name>
-    <description><![CDATA[근교 권역 20곳 — 도쿄 미식 지도 공유판 539곳]]></description>
+    <description><![CDATA[근교 권역 20곳 — 도쿄 미식 지도 공유판 540곳]]></description>
     <Placemark>
       <name>시바타</name>
       <description><![CDATA[<b>권역</b> 근교 · 고마에<br><b>카테고리</b> 라멘 · <b>등급</b> S<br><b>구글 평점</b> 4.2 (1,937)<br><b>대표 메뉴</b> 쇼유·시오 라멘 한 그릇 (+차슈·반숙란) — 첫 방문은 기본 메뉴, 면 익힘·기름은 주문서로<br><b>영업</b> (목·일 휴무)<br><b>휴무</b> 일·목 휴무<br><b>태그</b> 🔥 로컬·백명점<br><b>메모</b> 간장 11종 블렌드. 特製中華そば<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E3%81%97%E3%81%B0%E7%94%B0+%EA%B3%A0%EB%A7%88%EC%97%90+Tokyo">Google Maps에서 열기</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.631912,139.576631">길찾기</a> · <a href="https://tabelog.com/rstLst/?sw=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E3%81%97%E3%81%B0%E7%94%B0">타베로그 검색</a>]]></description>
